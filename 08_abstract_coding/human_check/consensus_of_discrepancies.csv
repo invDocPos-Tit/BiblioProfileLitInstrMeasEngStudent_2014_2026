@@ -1,0 +1,12 @@
+id,indicador,coder_A,coder_B,consensus
+R03,intervencion,0,1,0
+R03,evidencia_especifica,0,1,0
+R12,modelo_explicativo,1,0,0
+R18,intervencion,1,0,0
+R25,intervencion,0,1,0
+R31,intervencion,1,0,1
+R40,construccion,1,0,1
+R41,construccion,0,1,0
+R46,intervencion,0,1,0
+R59,modelo_explicativo,1,0,1
+R65,intervencion,0,1,1

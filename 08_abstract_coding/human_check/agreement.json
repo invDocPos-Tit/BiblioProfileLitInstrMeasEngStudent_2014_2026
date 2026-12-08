@@ -1,0 +1,142 @@
+{
+ "n": 70,
+ "semilla": 42,
+ "replicas": 10000,
+ "planillas": [
+  "revisada/planilla_codificador_A_res.csv",
+  "revisada/planilla_codificador_B_res.csv"
+ ],
+ "entre_personas": {
+  "intervencion": {
+   "n": 70,
+   "acuerdo_pct": 91.4,
+   "kappa": 0.827,
+   "kappa_ic95": [
+    0.683,
+    0.943
+   ],
+   "pabak": 0.829,
+   "si_si": 29,
+   "si_no": 2,
+   "no_si": 4,
+   "no_no": 35
+  },
+  "construccion": {
+   "n": 70,
+   "acuerdo_pct": 97.1,
+   "kappa": 0.939,
+   "kappa_ic95": [
+    0.843,
+    1.0
+   ],
+   "pabak": 0.943,
+   "si_si": 25,
+   "si_no": 1,
+   "no_si": 1,
+   "no_no": 43
+  },
+  "modelo_explicativo": {
+   "n": 70,
+   "acuerdo_pct": 97.1,
+   "kappa": 0.932,
+   "kappa_ic95": [
+    0.823,
+    1.0
+   ],
+   "pabak": 0.943,
+   "si_si": 20,
+   "si_no": 2,
+   "no_si": 0,
+   "no_no": 48
+  },
+  "evidencia_especifica": {
+   "n": 70,
+   "acuerdo_pct": 98.6,
+   "kappa": 0.968,
+   "kappa_ic95": [
+    0.894,
+    1.0
+   ],
+   "pabak": 0.971,
+   "si_si": 23,
+   "si_no": 0,
+   "no_si": 1,
+   "no_no": 46
+  }
+ },
+ "consenso_humano_frente_a_reglas": {
+  "intervencion": {
+   "n": 70,
+   "acuerdo_pct": 80.0,
+   "kappa": 0.584,
+   "kappa_ic95": [
+    0.381,
+    0.766
+   ],
+   "pabak": 0.6,
+   "si_si": 20,
+   "si_no": 11,
+   "no_si": 3,
+   "no_no": 36,
+   "sensibilidad_reglas_pct": 64.5,
+   "especificidad_reglas_pct": 92.3,
+   "prevalencia_humana_pct": 44.3,
+   "prevalencia_reglas_pct": 32.9
+  },
+  "construccion": {
+   "n": 70,
+   "acuerdo_pct": 61.4,
+   "kappa": 0.111,
+   "kappa_ic95": [
+    -0.116,
+    0.34
+   ],
+   "pabak": 0.229,
+   "si_si": 8,
+   "si_no": 18,
+   "no_si": 9,
+   "no_no": 35,
+   "sensibilidad_reglas_pct": 30.8,
+   "especificidad_reglas_pct": 79.5,
+   "prevalencia_humana_pct": 37.1,
+   "prevalencia_reglas_pct": 24.3
+  },
+  "modelo_explicativo": {
+   "n": 70,
+   "acuerdo_pct": 85.7,
+   "kappa": 0.618,
+   "kappa_ic95": [
+    0.393,
+    0.811
+   ],
+   "pabak": 0.714,
+   "si_si": 12,
+   "si_no": 9,
+   "no_si": 1,
+   "no_no": 48,
+   "sensibilidad_reglas_pct": 57.1,
+   "especificidad_reglas_pct": 98.0,
+   "prevalencia_humana_pct": 30.0,
+   "prevalencia_reglas_pct": 18.6
+  },
+  "evidencia_especifica": {
+   "n": 70,
+   "acuerdo_pct": 91.4,
+   "kappa": 0.806,
+   "kappa_ic95": [
+    0.641,
+    0.937
+   ],
+   "pabak": 0.829,
+   "si_si": 20,
+   "si_no": 3,
+   "no_si": 3,
+   "no_no": 44,
+   "sensibilidad_reglas_pct": 87.0,
+   "especificidad_reglas_pct": 93.6,
+   "prevalencia_humana_pct": 32.9,
+   "prevalencia_reglas_pct": 32.9
+  }
+ },
+ "discrepancias_resueltas": 11
+}

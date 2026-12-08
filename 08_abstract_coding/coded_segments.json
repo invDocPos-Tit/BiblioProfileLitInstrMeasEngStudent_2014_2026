@@ -1,0 +1,8345 @@
+[
+{
+"n": 1,
+"document": "Ahn2014",
+"start": 0,
+"end": 1389,
+"codes": [
+"instrument creation",
+"assessment",
+"engineering education",
+"exploratory factor analysis",
+"measurement property",
+"leadership",
+"adaptability",
+"synthesis",
+"mixed method",
+"interview",
+"factor analysis",
+"survey",
+"questionnaire",
+"item"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 2,
+"document": "Ahn2014",
+"start": 1390,
+"end": 1682,
+"codes": [
+"assessment tool",
+"engineering leadership",
+"learning outcome",
+"leadership",
+"change",
+"synthesis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 3,
+"document": "Garriott2021",
+"start": 0,
+"end": 1181,
+"codes": [
+"engineering learning experiences scale",
+"reliability",
+"validity",
+"sub-factor",
+"reliability analysis",
+"validity analysis",
+"correlation",
+"scale",
+"22-item",
+"theory-based"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 4,
+"document": "Mamaril2016",
+"start": 0,
+"end": 1498,
+"codes": [
+"self-efficacy measure",
+"general engineering",
+"engineering skill",
+"factor structure",
+"validity",
+"reliability",
+"experimental skill",
+"tinkering skill",
+"design skill",
+"factor analyse",
+"regression analyse",
+"self-efficacy scale",
+"southeastern university",
+"united state",
+"unidimensional",
+"multidimensional",
+"factor"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 5,
+"document": "Mamaril2016",
+"start": 1499,
+"end": 1885,
+"codes": [
+"reliability",
+"validity",
+"predictive utility",
+"self-efficacy scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 6,
+"document": "Benjamin2026",
+"start": 0,
+"end": 1393,
+"codes": [
+"cpse",
+"laese",
+"self-efficacy gain",
+"prior experience",
+"programming skill",
+"matlab",
+"pre-post survey",
+"self-efficacy",
+"scale",
+"variation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 7,
+"document": "McCormick2015",
+"start": 0,
+"end": 1469,
+"codes": [
+"assessment instrument",
+"sustainable engineering",
+"validation",
+"reliability",
+"self-efficacy",
+"value",
+"affect",
+"attitude",
+"belief",
+"principal components analysis",
+"cronbach's alpha",
+"survey instrument",
+"diverse university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 8,
+"document": "Thite2024",
+"start": 0,
+"end": 1260,
+"codes": [
+"drive teamwork rubric",
+"teamwork skill",
+"reliability",
+"validity",
+"factor analysis",
+"transversal competency",
+"exploratory analysis",
+"confirmatory analysis",
+"mcdonald's omega",
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 9,
+"document": "Liu2025a",
+"start": 0,
+"end": 1257,
+"codes": [
+"self-report scale",
+"creative self-efficacy",
+"critical thinking",
+"metacognition",
+"problem-solving skill",
+"statistical significance",
+"direct effect",
+"empirical evidence",
+"pls-sem",
+"measurement analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 10,
+"document": "Liu2025a",
+"start": 1258,
+"end": 2042,
+"codes": [
+"critical thinking",
+"metacognition"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 11,
+"document": "AlvarezSiordia2025",
+"start": 0,
+"end": 1116,
+"codes": [
+"rimm",
+"mslq",
+"spanish validation",
+"motivation increase",
+"self-efficacy",
+"comparison",
+"experimental group",
+"control group",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 12,
+"document": "Idkhan2021",
+"start": 0,
+"end": 1322,
+"codes": [
+"questionnaire",
+"employability skill",
+"confirmatory factor analysis",
+"data analysis",
+"communication",
+"transversal skill",
+"cfa",
+"primary data",
+"indonesia",
+"universitas negeri makassar"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 13,
+"document": "Ro2015",
+"start": 0,
+"end": 1462,
+"codes": [
+"contextual competence scale",
+"engineering student",
+"validity evidence",
+"content",
+"structural",
+"discriminant",
+"criterion",
+"expert review",
+"pilot test",
+"factor analysis",
+"statistical analysis",
+"scale",
+"contextual competence",
+"united state",
+"national sample",
+"variation",
+"student characteristics",
+"curricular experience"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 14,
+"document": "Ro2015",
+"start": 1463,
+"end": 1794,
+"codes": [
+"contextual competence scale",
+"abet",
+"engineering program",
+"scale",
+"contextual competence"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 15,
+"document": "Chan2017",
+"start": 0,
+"end": 1441,
+"codes": [
+"generic skills perception questionnaire",
+"validation",
+"engineering student",
+"reliability",
+"validity",
+"factor analysis",
+"generic skill",
+"transversal competency",
+"exploratory factor analysis",
+"confirmatory factor analysis",
+"psychometric property",
+"questionnaire",
+"measurement instrument",
+"hong kong",
+"university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 16,
+"document": "Chan2017",
+"start": 1442,
+"end": 1730,
+"codes": [
+"reliability",
+"validity",
+"questionnaire",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 17,
+"document": "AlonsoGalicia2025",
+"start": 0,
+"end": 1424,
+"codes": [
+"structured questionnaire",
+"competency measurement",
+"statistical validation",
+"t-test",
+"systemic thinking",
+"critical thinking",
+"scientific thinking",
+"descriptive analysis",
+"cross-sectional",
+"statistical test",
+"questionnaire",
+"mexico"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 18,
+"document": "AlonsoGalicia2025",
+"start": 1425,
+"end": 2310,
+"codes": [
+"scientific thinking",
+"reasoning-for-complexity",
+"mexico"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 19,
+"document": "TueroODonnell2026b",
+"start": 0,
+"end": 1136,
+"codes": [
+"assessment instrument",
+"expert-validated",
+"open-ended question",
+"polarisation ratio",
+"response quality",
+"cognitive level",
+"critical thinking",
+"analysis",
+"synthesis",
+"evaluation",
+"content analysis",
+"bloom's taxonomy",
+"deductive categorization",
+"colombia",
+"caribbean"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 20,
+"document": "Nguyen2022",
+"start": 0,
+"end": 1421,
+"codes": [
+"questionnaire",
+"data collection",
+"positive relationship",
+"tpb",
+"entrepreneurial intention",
+"sem-pl",
+"smartpl",
+"methodology",
+"structured questionnaire",
+"vietnam",
+"ho chi minh city"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 21,
+"document": "Nguyen2022",
+"start": 1422,
+"end": 1829,
+"codes": [
+"vietnam"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 22,
+"document": "Huang2020",
+"start": 0,
+"end": 1279,
+"codes": [
+"questionnaire",
+"performance evaluation",
+"dbl approach",
+"viability",
+"effectiveness",
+"learning demand",
+"teaching procedure",
+"system-thinking",
+"multidisciplinary application",
+"collaboration",
+"stakeholder questionnaire",
+"effectiveness assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 23,
+"document": "Durak2026",
+"start": 0,
+"end": 1479,
+"codes": [
+"t-gase",
+"competency assessment",
+"generative ai",
+"psychometric property",
+"internal consistency",
+"model fit",
+"application",
+"expectation",
+"ethics",
+"evaluation",
+"efa",
+"cfa",
+"hinkin's framework",
+"scale",
+"multidimensional",
+"diverse discipline"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 24,
+"document": "Durak2026",
+"start": 1480,
+"end": 2024,
+"codes": [
+"t-gase",
+"genai literacy",
+"practical skill",
+"ethical skill",
+"evaluative skill",
+"prompt crafting",
+"misinformation detection",
+"instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 25,
+"document": "LopezFernandez2024",
+"start": 0,
+"end": 1382,
+"codes": [
+"lsp activity",
+"pre/post test",
+"questionnaire",
+"cluster-randomized trial",
+"knowledge assessment",
+"student perception",
+"software development",
+"engineering activity",
+"trial",
+"test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 26,
+"document": "Antelis2025",
+"start": 0,
+"end": 1303,
+"codes": [
+"music model inventory",
+"competency assessment",
+"improvement",
+"self-reported motivation",
+"data analysis",
+"machine learning",
+"active participation",
+"measurement analysis",
+"grades improvement",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 27,
+"document": "RevillaCuesta2026",
+"start": 0,
+"end": 1442,
+"codes": [
+"likert-scale survey",
+"peer-and self-critical skill",
+"evaluation dimension",
+"evaluation alignment",
+"average deviation",
+"peer-critical competence",
+"peer-critical skill",
+"self-critical skill",
+"critical thinking",
+"evaluation",
+"analyses of variance",
+"verification",
+"likert-scale",
+"survey",
+"variability",
+"consistency"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 28,
+"document": "RevillaCuesta2026",
+"start": 1443,
+"end": 2286,
+"codes": [
+"critical thinking"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 29,
+"document": "Pereira2026",
+"start": 0,
+"end": 1327,
+"codes": [
+"usability questionnaire",
+"engagement questionnaire",
+"pre-/postlearning item",
+"usability",
+"engagement",
+"perceived improvement",
+"hazard recognition",
+"quantitative analysis",
+"qualitative interview",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 30,
+"document": "Pereira2026",
+"start": 1328,
+"end": 1786,
+"codes": [
+"hazard recognition"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 31,
+"document": "Arredondo2025",
+"start": 0,
+"end": 1429,
+"codes": [
+"rubric",
+"peer review",
+"assessment",
+"reliability",
+"comparison",
+"grading",
+"incognito reviewer",
+"analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 32,
+"document": "Arredondo2025",
+"start": 1430,
+"end": 1684,
+"codes": [
+"reliability",
+"peer assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 33,
+"document": "Cruz2021",
+"start": 0,
+"end": 1416,
+"codes": [
+"questionnaire",
+"transversal competency",
+"validation",
+"reliability",
+"validity",
+"efa",
+"cfa",
+"cronbach's alpha",
+"teamwork",
+"lifelong learning",
+"entrepreneurial competency",
+"reliability testing",
+"the netherland"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 34,
+"document": "Bolhari2026",
+"start": 0,
+"end": 1432,
+"codes": [
+"likert-scale survey",
+"expectancy-value theory",
+"innovation self-efficacy",
+"statistically significant gain",
+"questioning",
+"observing",
+"experimenting",
+"idea networking",
+"associational thinking",
+"presurvey",
+"postsurvey",
+"comparison",
+"likert-scale",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 35,
+"document": "Bodnar2017",
+"start": 1391,
+"end": 2681,
+"codes": [
+"rubrics",
+"survey",
+"communication skill",
+"reliability",
+"validation",
+"oral communication",
+"written communication",
+"content analysis",
+"coding scheme"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 36,
+"document": "Carter2026",
+"start": 0,
+"end": 1335,
+"codes": [
+"vr-based tool",
+"visual damage identification",
+"structural assessment",
+"damage identification",
+"condition assessment",
+"vr tool",
+"educational instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 37,
+"document": "Carter2026",
+"start": 1336,
+"end": 2159,
+"codes": [
+"engineering self-efficacy scale",
+"measurable improvement",
+"damage assessment skill",
+"structured motivation model",
+"validated scale",
+"self-efficacy scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 38,
+"document": "Rezvanifar2020",
+"start": 0,
+"end": 1182,
+"codes": [
+"project-based technique",
+"self-efficacy scale",
+"internal consistency",
+"cronbach's alpha",
+"programming application",
+"medical device development",
+"self-efficacy",
+"career decision-making",
+"internal consistency analysis",
+"scale",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 39,
+"document": "Psycharis2021",
+"start": 0,
+"end": 1414,
+"codes": [
+"questionnaire",
+"self-efficacy",
+"computational thinking",
+"effectiveness",
+"ct efficacy",
+"pre-and-post assessment",
+"questionnaire application",
+"greece"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 40,
+"document": "Tafakur2024",
+"start": 0,
+"end": 1446,
+"codes": [
+"questionnaire",
+"validity",
+"reliability",
+"quantitative analysis",
+"structural equation modeling",
+"indonesia",
+"yogyakarta"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 41,
+"document": "Kim2024",
+"start": 0,
+"end": 1176,
+"codes": [
+"analytic rubric",
+"cybersecurity skill",
+"creativity",
+"inter-rater agreement",
+"reliability",
+"statistical method",
+"consistency",
+"agreement"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 42,
+"document": "Kim2024",
+"start": 1177,
+"end": 1619,
+"codes": [
+"analytic rubric",
+"modeling problem",
+"problem-solving",
+"creativity",
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 43,
+"document": "Endryansyah2026",
+"start": 0,
+"end": 1423,
+"codes": [
+"performance test",
+"survey questionnaire",
+"post-test score",
+"n-gain",
+"effect size",
+"plc design",
+"technical skill",
+"quasi-experimental study",
+"comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 44,
+"document": "Nogueira2021",
+"start": 0,
+"end": 1494,
+"codes": [
+"work experience questionnaire",
+"adaptation",
+"validation",
+"convergent validity",
+"discriminant validity",
+"model fit",
+"problem-solving",
+"general competency",
+"confirmatory factor analysis",
+"psychometric evaluation",
+"questionnaire",
+"portugal",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 45,
+"document": "Nogueira2021",
+"start": 1495,
+"end": 1660,
+"codes": [
+"tool",
+"validation",
+"engineering student"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 46,
+"document": "AlMamun2022",
+"start": 0,
+"end": 1224,
+"codes": [
+"online learning readiness",
+"motivation",
+"self-efficacy",
+"situational factor",
+"validity",
+"exploratory factor analysis",
+"structural equation modelling",
+"bangladesh"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 47,
+"document": "Sabri2025",
+"start": 0,
+"end": 1431,
+"codes": [
+"questionnaire",
+"self-perceived employability",
+"internal consistency",
+"statistical technique",
+"structural equations modeling",
+"morocco"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 48,
+"document": "GutierrezdeRave2025",
+"start": 0,
+"end": 1488,
+"codes": [
+"survey",
+"performance assessment",
+"reflection",
+"quantitative analysis",
+"effect size",
+"reliability",
+"conceptual understanding",
+"graphical accuracy",
+"procedural consistency",
+"spatial reasoning",
+"quantitative method",
+"mean comparison",
+"t-test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 49,
+"document": "Balgiu2024",
+"start": 0,
+"end": 1433,
+"codes": [
+"iese",
+"romanian version",
+"entrepreneurial self-efficacy",
+"reliability",
+"discriminant validity",
+"psychometric property",
+"cfa",
+"reliability assessment",
+"gender invariance",
+"scale",
+"romania"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 50,
+"document": "Balgiu2024",
+"start": 1434,
+"end": 2059,
+"codes": [
+"iese",
+"self-efficacy",
+"engineering student",
+"validity",
+"accuracy",
+"romania"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 51,
+"document": "GalvanSanchez2017",
+"start": 0,
+"end": 1438,
+"codes": [
+"scoring rubric",
+"oral presentation skill",
+"intra-rater consistency",
+"inter-rater consistency",
+"cronbach's alpha",
+"measurement-property analysis",
+"holistic procedure",
+"analytic procedure"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 52,
+"document": "GalvanSanchez2017",
+"start": 1439,
+"end": 1980,
+"codes": [
+"scoring rubric",
+"validation",
+"oral presentation",
+"validity",
+"reliability",
+"suitability",
+"professional context",
+"reliability assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 53,
+"document": "Partanen2024",
+"start": 0,
+"end": 1328,
+"codes": [
+"questionnaire",
+"peer assessment",
+"self-assessment",
+"correlation",
+"burnout",
+"self-efficacy",
+"learning approach",
+"learning",
+"motivation",
+"cynicism",
+"exploratory factor analysis",
+"perception factor",
+"pedagogical measure",
+"likert-item",
+"finland"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 54,
+"document": "Liu2026a",
+"start": 0,
+"end": 1449,
+"codes": [
+"gai-assisted engineering creativity scale",
+"creativity",
+"engineering",
+"internal consistency",
+"four-factor structure",
+"temporal stability",
+"intentionality",
+"collaboration",
+"item refinement",
+"model comparison",
+"reliability",
+"validity",
+"scale",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 55,
+"document": "TueroODonnell2026a",
+"start": 0,
+"end": 1345,
+"codes": [
+"assessment instrument",
+"open-ended question",
+"critical thinking",
+"credibility",
+"dependability",
+"stability coefficient",
+"analysis",
+"synthesis",
+"evaluation",
+"transversal competency",
+"expert judgment",
+"stability test",
+"statistical coefficient"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 56,
+"document": "TueroODonnell2026a",
+"start": 1346,
+"end": 1690,
+"codes": [
+"psychometric confirmation",
+"skill instability",
+"future research"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 57,
+"document": "MoranSoto2022",
+"start": 0,
+"end": 1236,
+"codes": [
+"adapted item",
+"survey",
+"math anxiety",
+"self-efficacy",
+"content validity",
+"reliability",
+"validity test",
+"manova",
+"group difference"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 58,
+"document": "Neumann2015",
+"start": 0,
+"end": 1492,
+"codes": [
+"instrument",
+"mathematics",
+"engineering",
+"reliability",
+"validity",
+"cognitive validity",
+"engineering competence",
+"rasch analysis",
+"think-aloud protocol",
+"large-scale instrument",
+"assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 59,
+"document": "BaqueroSierra2025",
+"start": 0,
+"end": 1397,
+"codes": [
+"ceas",
+"validation",
+"engineering student"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 60,
+"document": "BaqueroSierra2025",
+"start": 1398,
+"end": 1679,
+"codes": [
+"structural validity",
+"utility",
+"self-compassion",
+"ethical reasoning",
+"social responsibility"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 61,
+"document": "Bento2026b",
+"start": 0,
+"end": 1452,
+"codes": [
+"rubric",
+"competency assessment",
+"inter-rater reliability",
+"κ=0.78",
+"systems thinking",
+"simulation modeling",
+"industrial automation",
+"evidence-based decision-making",
+"structured rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 62,
+"document": "Chien2022",
+"start": 0,
+"end": 1389,
+"codes": [
+"industrial design scale",
+"self-efficacy",
+"anxiety",
+"reliability",
+"validity",
+"factor analysis",
+"problem solving",
+"information collecting",
+"model prototyping",
+"item analysis",
+"exploratory factor analysis",
+"confirmatory factor analysis",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 63,
+"document": "Power2025",
+"start": 0,
+"end": 1451,
+"codes": [
+"self-efficacy scale",
+"mamaril et al",
+"engineering student",
+"measurement property",
+"general self-efficacy",
+"distinct domain",
+"mixed-method",
+"quantitative measurement",
+"qualitative insight",
+"scale",
+"self-efficacy",
+"ireland"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 64,
+"document": "Chonsalasin2022",
+"start": 0,
+"end": 1398,
+"codes": [
+"questionnaire",
+"engineering skill self-efficacy",
+"digital skill",
+"learning strategy",
+"structural equation modeling",
+"validation",
+"achievement goal orientation",
+"measurement analysis",
+"thailand"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 65,
+"document": "Korkmaz2025",
+"start": 0,
+"end": 1468,
+"codes": [
+"epra",
+"cultural adaptation",
+"social responsibility",
+"reliability",
+"ctt",
+"irt",
+"efa",
+"cfa",
+"construct validity",
+"scale",
+"turkey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 66,
+"document": "Ivanov2020",
+"start": 0,
+"end": 1385,
+"codes": [
+"assessment test",
+"mathematical competency",
+"multiple-choice",
+"problem-solving",
+"survey",
+"regression model",
+"classification model",
+"fit",
+"correct classification",
+"linear algebra",
+"analytic geometry",
+"cart method",
+"comparative analysis",
+"cross-table",
+"reliability statistics",
+"multiple-choice test",
+"problem-solving task"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 67,
+"document": "Power2026",
+"start": 0,
+"end": 1074,
+"codes": [
+"engineering self-efficacy scale",
+"factor structure",
+"self-efficacy",
+"engineering task",
+"factor structure evaluation",
+"scale",
+"open item"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 68,
+"document": "EstebanIbanez2026",
+"start": 0,
+"end": 1452,
+"codes": [
+"casem questionnaire",
+"environmental knowledge",
+"pro-environmental behaviour",
+"measurement property",
+"significant difference",
+"environmental attitude",
+"cross-sectional survey",
+"knowledge assessment",
+"questionnaire",
+"casem",
+"andalusian university",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 69,
+"document": "Ehlert2019",
+"start": 0,
+"end": 1289,
+"codes": [
+"decision-making competency inventory",
+"survey instrument",
+"exploratory factor analysis",
+"confirmatory factor analysis",
+"four-factor solution",
+"decision-making skill",
+"choice of major",
+"self-regulated decision-making",
+"measurement-property analysis",
+"efa",
+"cfa",
+"southeastern united state",
+"public institution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 70,
+"document": "LaraMunoz2026a",
+"start": 0,
+"end": 1322,
+"codes": [
+"likert questionnaire",
+"competency measurement",
+"reliability",
+"cronbach's alpha",
+"quasi-experimental design",
+"statistical analysis",
+"rubrics",
+"mexico"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 71,
+"document": "Tormey2023",
+"start": 0,
+"end": 1367,
+"codes": [
+"ipmq",
+"professional skill",
+"engineering education",
+"validity",
+"reliability",
+"measurement property",
+"project planning",
+"risk analysis",
+"ethical design",
+"communication",
+"teamwork",
+"reliability assessment",
+"validity assessment",
+"questionnaire",
+"french",
+"english",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 72,
+"document": "Raelin2014",
+"start": 0,
+"end": 1495,
+"codes": [
+"new scale",
+"validation",
+"pathways model",
+"retention factor",
+"successive analyse",
+"data submission",
+"survey",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 73,
+"document": "Yi2018",
+"start": 0,
+"end": 1455,
+"codes": [
+"entrepreneurial motivation scale",
+"validity evidence",
+"factor structure",
+"psychometric property",
+"psychometric analysis",
+"mediation analysis",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 74,
+"document": "Qi2023",
+"start": 0,
+"end": 1135,
+"codes": [
+"questionnaire",
+"contextual competence",
+"sustainability",
+"positive influence",
+"teaching",
+"student interaction",
+"extracurricular engagement",
+"direct effect",
+"indirect effect",
+"analysis",
+"china",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 75,
+"document": "Lee2026",
+"start": 0,
+"end": 1491,
+"codes": [
+"generative ai competence scale",
+"evaluation tool",
+"information literacy",
+"content creation",
+"problem-solving",
+"communication",
+"collaboration",
+"safety",
+"ethics"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 76,
+"document": "Lee2026",
+"start": 1492,
+"end": 2116,
+"codes": [
+"genaicomp",
+"ai competence",
+"data literacy",
+"problem-solving",
+"ethical awareness"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 77,
+"document": "Nantha2026",
+"start": 0,
+"end": 1437,
+"codes": [
+"learning achievement test",
+"problem-solving skills rubric",
+"satisfaction questionnaire",
+"validity",
+"reliability",
+"conceptual understanding",
+"problem-solving skill",
+"manova",
+"mixed anova",
+"test",
+"rubric",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 78,
+"document": "Zirakian2026",
+"start": 0,
+"end": 1316,
+"codes": [
+"rubric-based assessment",
+"capstone design",
+"sustainability",
+"leed gold",
+"publication acceptance",
+"effectiveness",
+"building design",
+"sustainable retrofitting",
+"leed principle",
+"sustainability literacy",
+"scholarly communication",
+"evaluation",
+"leed scorecard",
+"publication record",
+"rubric",
+"assessment",
+"usa",
+"public university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 79,
+"document": "Zirakian2026",
+"start": 1317,
+"end": 2143,
+"codes": [
+"ethical reasoning",
+"professional communication"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 80,
+"document": "Berdanier2021",
+"start": 0,
+"end": 1440,
+"codes": [
+"validated survey",
+"writing attitude",
+"statistical link",
+"pearson correlation",
+"rhetorical pattern",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 81,
+"document": "Shreyas2026",
+"start": 0,
+"end": 1400,
+"codes": [
+"structured questionnaire",
+"validated scale",
+"sem result",
+"statistical significance",
+"cognitive competency",
+"social competency",
+"sem",
+"measurement analysis",
+"questionnaire",
+"india",
+"geographical context"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 82,
+"document": "Anwar2023",
+"start": 0,
+"end": 1260,
+"codes": [
+"questionnaire",
+"validation",
+"direct effect",
+"indirect effect",
+"statistical analysis",
+"entrepreneurial passion",
+"motivation",
+"amos",
+"process macro",
+"spss",
+"oman"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 83,
+"document": "Achuodho2025",
+"start": 0,
+"end": 1462,
+"codes": [
+"online questionnaire",
+"questionnaire",
+"kenya",
+"nyanza region"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 84,
+"document": "Luk2020",
+"start": 0,
+"end": 1309,
+"codes": [
+"work experience questionnaire",
+"validation",
+"engineering student",
+"reliability",
+"validity",
+"factor analysis",
+"generic competency",
+"psychometric property",
+"questionnaire",
+"hong kong",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 85,
+"document": "Luk2020",
+"start": 1310,
+"end": 1881,
+"codes": [
+"weq",
+"engineering",
+"internship",
+"reliability",
+"validity",
+"questionnaire",
+"hong kong"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 86,
+"document": "Jia2025",
+"start": 0,
+"end": 1482,
+"codes": [
+"metacognitive awareness inventory",
+"instrument",
+"measurement evidence",
+"significant improvement",
+"procedural knowledge",
+"evaluation skill",
+"metacognitive regulation",
+"planning",
+"monitoring",
+"evaluation",
+"mixed-method",
+"quantitative",
+"qualitative",
+"questionnaire",
+"mai",
+"malaysia",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 87,
+"document": "Xie2026a",
+"start": 0,
+"end": 1199,
+"codes": [
+"questionnaire",
+"performance task",
+"thematic analysis",
+"interpretation",
+"model assumption",
+"predictive accuracy",
+"parameter regression",
+"binary interaction",
+"quantitative evaluation",
+"qualitative analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 88,
+"document": "Viegas2023",
+"start": 0,
+"end": 1459,
+"codes": [
+"questionnaire",
+"validation",
+"statistical analysis",
+"factor",
+"technical competency",
+"cognitive resource",
+"communication",
+"teamwork",
+"emotional management",
+"factor analysis",
+"measurement analysis",
+"portugal"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 89,
+"document": "Chen2026a",
+"start": 0,
+"end": 1485,
+"codes": [
+"questionnaire",
+"survey",
+"engineering thinking",
+"self-efficacy",
+"student engagement",
+"reliability",
+"validity",
+"internal consistency",
+"convergent validity",
+"discriminant validity",
+"descriptive statistics",
+"bivariate correlation",
+"pls-sem",
+"bootstrap resampling",
+"eastern china"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 90,
+"document": "Martin2022",
+"start": 0,
+"end": 1433,
+"codes": [
+"grit scale",
+"mslq",
+"predictive relationship",
+"gpa impact",
+"self-regulated learning",
+"intrinsic value",
+"self-efficacy",
+"correlation analysis",
+"regression analysis",
+"self-report questionnaire",
+"scale",
+"various nationality"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 91,
+"document": "Illanes2025",
+"start": 0,
+"end": 1287,
+"codes": [
+"performance questionnaire",
+"derivative understanding",
+"validity",
+"reliability",
+"expert review",
+"graphical slope",
+"symbolic differentiation",
+"mixed method",
+"exploratory-descriptive design",
+"chile"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 92,
+"document": "Haryudo2022",
+"start": 0,
+"end": 1130,
+"codes": [
+"questionnaire",
+"measures of typical performance",
+"r-square",
+"indicator reliability",
+"predictive relevance",
+"electrical installation automation",
+"motivation",
+"critical thinking",
+"sem-pl",
+"statistical analysis",
+"university",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 93,
+"document": "Rahimi2025",
+"start": 0,
+"end": 1467,
+"codes": [
+"growth mindset",
+"fear of failure",
+"self-efficacy",
+"academic resilience",
+"predictive relationship",
+"performance",
+"student outcome",
+"repeated measure",
+"attitude",
+"study methodology",
+"scale",
+"validated instrument",
+"three university",
+"data collection"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 94,
+"document": "Davies2022",
+"start": 0,
+"end": 1478,
+"codes": [
+"nlp application",
+"feedback instrument",
+"written communication",
+"hand scoring",
+"nlp analysis",
+"analytic rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 95,
+"document": "Zhao2023",
+"start": 0,
+"end": 1447,
+"codes": [
+"questionnaire",
+"bim curriculum",
+"competency assessment",
+"curriculum effectiveness",
+"academic performance",
+"data analysis",
+"china",
+"administrative region"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 96,
+"document": "Pawar2026a",
+"start": 0,
+"end": 1474,
+"codes": [
+"questionnaire",
+"validation",
+"cvi",
+"improvement",
+"statistical analysis",
+"mean score",
+"conceptual understanding",
+"problem-solving",
+"creativity",
+"learning experience",
+"descriptive analysis",
+"inferential analysis",
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 97,
+"document": "Pawar2026a",
+"start": 1475,
+"end": 2115,
+"codes": [
+"self-reported data",
+"creativity",
+"satisfaction",
+"limitation",
+"self-reported",
+"objective measure",
+"longitudinal design",
+"single-institution",
+"limited diversity"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 98,
+"document": "Nurtanto2026",
+"start": 0,
+"end": 1494,
+"codes": [
+"augmented reality",
+"learning medium",
+"vocational education",
+"validity",
+"expert judgment",
+"learning outcome",
+"differential system",
+"automotive education",
+"descriptive statistics",
+"paired t-test",
+"effectiveness",
+"validation sheet",
+"questionnaire",
+"assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 99,
+"document": "Zhou2025",
+"start": 0,
+"end": 1326,
+"codes": [
+"communication",
+"creativity",
+"critical thinking",
+"ethics"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 100,
+"document": "Zhou2025",
+"start": 1327,
+"end": 2544,
+"codes": [
+"questionnaire",
+"genai competency",
+"kruskal-wallis test",
+"latent profile analysis",
+"genai literacy",
+"statistical analysis",
+"thematic analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 101,
+"document": "Zhou2025",
+"start": 2545,
+"end": 3968,
+"codes": [
+"technical proficiency",
+"assessment method"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 102,
+"document": "Lavrsen2024",
+"start": 0,
+"end": 1470,
+"codes": [
+"design mindset inventory",
+"engineering student",
+"validity",
+"reliability",
+"factor analysis",
+"conversation",
+"iteration",
+"co-evolution",
+"imagination",
+"correlation",
+"inventory"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 103,
+"document": "ChamorroAtalaya2022",
+"start": 0,
+"end": 1420,
+"codes": [
+"questionnaire",
+"indicator",
+"reliability",
+"cronbach's alpha",
+"reliability assessment",
+"peru",
+"national technological university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 104,
+"document": "Khampirat2021",
+"start": 0,
+"end": 1253,
+"codes": [
+"mslq",
+"motivation",
+"learning",
+"reliability",
+"validity",
+"factor analysis",
+"confirmatory factor analysis",
+"model comparison",
+"questionnaire",
+"thailand"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 105,
+"document": "LeChasseur2025",
+"start": 0,
+"end": 1494,
+"codes": [
+"salg",
+"survey",
+"validity",
+"reliability",
+"latent construct",
+"concept knowledge",
+"skill",
+"statics",
+"self-efficacy",
+"feedback mechanism",
+"criterion validity",
+"instrument",
+"two university",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 106,
+"document": "Demir2026",
+"start": 0,
+"end": 1480,
+"codes": [
+"e-tml",
+"techno-mathematical literacy",
+"reliability",
+"validity",
+"model fit",
+"data literacy",
+"error analysis",
+"technology processe",
+"mathematical representation",
+"mathematical communication",
+"decision-making",
+"efa",
+"pls-cca",
+"validation",
+"self-report scale",
+"türkiye"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 107,
+"document": "Demir2026",
+"start": 1481,
+"end": 2379,
+"codes": [
+"e-tml",
+"techno-mathematical literacy",
+"engineering student",
+"psychometric validation",
+"reliability",
+"validity",
+"technology-supported",
+"mathematical competency",
+"scale",
+"standardized tool"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 108,
+"document": "Mangkalajan2026",
+"start": 0,
+"end": 1501,
+"codes": [
+"hardware-in-the-loop",
+"rubrics",
+"survey",
+"abet",
+"accuracy",
+"nrmse",
+"ncc",
+"modeling",
+"system identification",
+"real-time implementation",
+"engagement",
+"flexibility",
+"confidence",
+"experimental result"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 109,
+"document": "Sakti2025",
+"start": 0,
+"end": 1401,
+"codes": [
+"learning model",
+"pre-test",
+"post-test",
+"questionnaire",
+"observation",
+"feedback",
+"enhanced understanding",
+"problem-solving",
+"qualitative data",
+"computational thinking",
+"problem-solving skill",
+"systematic approach",
+"needs analysis",
+"curriculum analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 110,
+"document": "IborraUrios2015",
+"start": 0,
+"end": 1207,
+"codes": [
+"rubrics",
+"teamwork",
+"communication",
+"written communication",
+"oral communication",
+"student validation",
+"perception analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 111,
+"document": "Tufino2026",
+"start": 0,
+"end": 1384,
+"codes": [
+"classical relativity concept inventory",
+"galilean relativity",
+"mean accuracy",
+"performance level",
+"visual interpretation",
+"physics reasoning",
+"qualitative coding",
+"analysis dimension",
+"validated instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 112,
+"document": "Tufino2026",
+"start": 1385,
+"end": 2425,
+"codes": [
+"reliability",
+"item-dependent",
+"unpredictability",
+"qualitative analysis",
+"error comparison",
+"variation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 113,
+"document": "Martin2021",
+"start": 0,
+"end": 1474,
+"codes": [
+"peep",
+"engineering intuition",
+"outcome assessment",
+"survey",
+"assessment tool"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 114,
+"document": "Martin2021",
+"start": 1475,
+"end": 2662,
+"codes": [
+"peep",
+"survey",
+"engineering intuition",
+"think-aloud session",
+"face validity",
+"usability"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 115,
+"document": "Jafarli2026",
+"start": 0,
+"end": 1352,
+"codes": [
+"ai-supported architecture",
+"learning analytics",
+"rubric-based evaluation",
+"adaptive feedback",
+"empirical validation",
+"pilot study",
+"pedagogical effectiveness",
+"pilot implementation",
+"effectiveness",
+"azerbaijani university",
+"nakhchivan state university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 116,
+"document": "Jafarli2026",
+"start": 1353,
+"end": 2690,
+"codes": [
+"project quality",
+"technical accuracy",
+"collaboration",
+"self-regulation",
+"student confidence",
+"trust level",
+"empirical validation",
+"student outcome",
+"ai feedback"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 117,
+"document": "Hegedus2026",
+"start": 0,
+"end": 1401,
+"codes": [
+"performance rubrics",
+"pre-post test",
+"project-based learning",
+"task completion",
+"iteration discipline",
+"systems thinking",
+"learning gain",
+"reliability",
+"retention",
+"ideation",
+"modelling",
+"prototyping",
+"testing",
+"optimisation",
+"engagement",
+"engagement measure",
+"process analytics",
+"concept test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 118,
+"document": "Hegedus2026",
+"start": 1402,
+"end": 1851,
+"codes": [
+"europe",
+"higher education"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 119,
+"document": "Sunny2025",
+"start": 0,
+"end": 1166,
+"codes": [
+"questionnaire",
+"validation",
+"negative impact",
+"orthographic skill",
+"mixed method",
+"qualitative",
+"south india",
+"engineering student"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 120,
+"document": "AriasRueda2025",
+"start": 0,
+"end": 1404,
+"codes": [
+"work experience questionnaire",
+"adaptation",
+"validation",
+"reliability",
+"validity",
+"cronbach's alpha",
+"generic competency",
+"transversal competency",
+"efa",
+"cfa",
+"structural validity",
+"questionnaire",
+"weq",
+"ecuador",
+"salesian polytechnic university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 121,
+"document": "Singh2025",
+"start": 0,
+"end": 1486,
+"codes": [
+"competency scale",
+"it/ite",
+"validation",
+"sample size",
+"expert interview",
+"item"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 122,
+"document": "Wesoowski2022",
+"start": 0,
+"end": 1486,
+"codes": [
+"survey",
+"likert-scale",
+"artistic competence",
+"soft skill",
+"statistical analysis",
+"training effectiveness",
+"creativity",
+"innovative thinking",
+"integration skill",
+"transversal competency",
+"measurement-property",
+"poland",
+"wrocław university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 123,
+"document": "FloresAmado2024",
+"start": 0,
+"end": 1460,
+"codes": [
+"validated questionnaire",
+"argumentative skill",
+"improvement",
+"justification",
+"application",
+"physics laws",
+"graphical interpretation",
+"argumentation",
+"pre-evaluation",
+"post-evaluation",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 124,
+"document": "SilveyraLeon2025",
+"start": 0,
+"end": 1328,
+"codes": [
+"validated scale",
+"entrepreneurial competency",
+"significant gain",
+"decision-making",
+"opportunity recognition",
+"resilience",
+"pre-and post-intervention",
+"statistical analyse"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 125,
+"document": "Duarte2016",
+"start": 0,
+"end": 1139,
+"codes": [
+"pro-sdl",
+"learning autonomy",
+"motivation",
+"self-efficacy",
+"learner autonomy",
+"initiative",
+"analysis",
+"learner characteristics",
+"comparison",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 126,
+"document": "HuangSaad2016",
+"start": 1496,
+"end": 2468,
+"codes": [
+"survey",
+"behavior inventory",
+"self-efficacy",
+"preliminary result",
+"validated measure",
+"entrepreneurial self-efficacy",
+"behavior",
+"validated survey",
+"open-ended question"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 127,
+"document": "Schar2018a",
+"start": 0,
+"end": 1251,
+"codes": [
+"ese-abet",
+"ese-sf",
+"abet criterion 3",
+"validity",
+"reliability",
+"self-efficacy",
+"technical skill",
+"professional skill",
+"mean comparison",
+"correlation",
+"regression",
+"factor analysis",
+"clustering",
+"self-efficacy scale",
+"public university",
+"private university",
+"consistency",
+"identical result"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 128,
+"document": "Nepal2023",
+"start": 1461,
+"end": 2167,
+"codes": [
+"scale",
+"ethical self-efficacy",
+"competency",
+"texas a&m university",
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 129,
+"document": "Wang2026d",
+"start": 0,
+"end": 1318,
+"codes": [
+"questionnaire",
+"wuhan"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 130,
+"document": "ElHassan2021",
+"start": 0,
+"end": 1023,
+"codes": [
+"internal exit exam",
+"assessment tool",
+"program learning outcome",
+"validation",
+"correlation",
+"performance evaluation",
+"performance analysis",
+"perception assessment",
+"exit exam",
+"assessment instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 131,
+"document": "Pinto2023",
+"start": 0,
+"end": 1171,
+"codes": [
+"gspq",
+"validation",
+"portuguese context",
+"confirmatory factor analysis",
+"measurement analysis",
+"questionnaire",
+"portugal",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 132,
+"document": "SanchezCarracedo2021b",
+"start": 0,
+"end": 1383,
+"codes": [
+"questionnaire",
+"sustainability competency",
+"composite indicator",
+"factor analysis",
+"validation",
+"spain"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 133,
+"document": "Kang2025",
+"start": 0,
+"end": 1474,
+"codes": [
+"intercultural effectiveness scale",
+"competence measurement",
+"quantitative analysis",
+"qualitative reflection",
+"intercultural competence",
+"qualitative data",
+"scale",
+"intercultural effectiveness",
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 134,
+"document": "Choe2019",
+"start": 0,
+"end": 1379,
+"codes": [
+"survey instrument",
+"development",
+"adaptation",
+"engineering competence",
+"interpersonal skill",
+"factor analysis",
+"multi-scale survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 135,
+"document": "Hauser2018",
+"start": 0,
+"end": 1299,
+"codes": [
+"f-komp",
+"validation",
+"modification",
+"factor analysis",
+"reliability analysis",
+"explorative analysis",
+"reliability",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 136,
+"document": "Hauser2018",
+"start": 1300,
+"end": 1534,
+"codes": [
+"questionnaire",
+"research-oriented",
+"student progress"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 137,
+"document": "Bordel2022",
+"start": 0,
+"end": 1291,
+"codes": [
+"questionnaire",
+"laboratory practice",
+"puzzle",
+"improved learning indicator",
+"cybersecurity competency",
+"autonomous learning",
+"collaborative learning",
+"personalized learning",
+"control group",
+"pilot group",
+"comparison",
+"spain",
+"universidad politécnica de madrid"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 138,
+"document": "Yamazaki2018",
+"start": 0,
+"end": 1431,
+"codes": [
+"can-do statement",
+"communication competency",
+"validation",
+"competency level",
+"foreign language",
+"engineering practice",
+"global communication",
+"transversal skill",
+"survey",
+"measurement instrument",
+"japan",
+"global comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 139,
+"document": "Aguilar2024",
+"start": 0,
+"end": 904,
+"codes": [
+"validated instrument",
+"reliability",
+"key competency",
+"cronbach's alpha",
+"technological mastery",
+"information management",
+"communication",
+"organizational skill",
+"quantitative methodology",
+"exploratory",
+"descriptive"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 140,
+"document": "KirupaPriyadarsini2024",
+"start": 0,
+"end": 1371,
+"codes": [
+"validated scale",
+"data collection",
+"structural equation modeling",
+"hypothetical model",
+"scale",
+"measurement instrument",
+"india",
+"geographical context"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 141,
+"document": "MarazaQuispe2026",
+"start": 0,
+"end": 1235,
+"codes": [
+"rubric",
+"software evaluation",
+"engineering",
+"statistical significance",
+"improvement",
+"indicator",
+"usability",
+"functionality",
+"reliability",
+"educational content",
+"descriptive statistics",
+"student's t-test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 142,
+"document": "PeraltaPenunuri2026",
+"start": 0,
+"end": 1442,
+"codes": [
+"covia",
+"curriculum material",
+"video",
+"statistical analysis",
+"wilcoxon signed-rank test",
+"learning gain",
+"introductory programming",
+"language element",
+"selective structure",
+"iterative structure",
+"longitudinal design",
+"quasi-experimental",
+"technology acceptance model",
+"video-based learning",
+"mexico"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 143,
+"document": "Ribeiro2026",
+"start": 0,
+"end": 1368,
+"codes": [
+"pbl-test",
+"arcs/imm",
+"uwes",
+"attention",
+"relevance",
+"satisfaction",
+"vigor",
+"dedication",
+"quantitative",
+"exploratory",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 144,
+"document": "Kleinpaul2026",
+"start": 0,
+"end": 1205,
+"codes": [
+"lotus blossom",
+"collaboration technique",
+"post-activity questionnaire",
+"collaboration assessment",
+"collaboration",
+"teamwork",
+"problem-solving",
+"post-activity analysis",
+"collaboration outcome",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 145,
+"document": "Kleinpaul2026",
+"start": 1206,
+"end": 1602,
+"codes": [
+"lotus blossom",
+"pedagogical approach",
+"collaboration",
+"effectiveness",
+"teamwork",
+"soft skill",
+"transversal competency"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 146,
+"document": "Masduki2022",
+"start": 0,
+"end": 1428,
+"codes": [
+"survey instrument",
+"wocs",
+"validation",
+"validity",
+"reliability",
+"efa",
+"oral communication",
+"technical skill",
+"factor analysis",
+"questionnaire",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 147,
+"document": "Masduki2022",
+"start": 1429,
+"end": 1586,
+"codes": [
+"cfa",
+"measurement analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 148,
+"document": "He2026b",
+"start": 1403,
+"end": 2701,
+"codes": [
+"likert-scale",
+"questionnaire",
+"competency assessment",
+"improvement",
+"task quality",
+"time efficiency",
+"comprehension",
+"task completion",
+"architecture analysis",
+"algorithm comprehension",
+"self-efficacy",
+"frustration",
+"subjective experience",
+"pre-test",
+"post-test",
+"correlation analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 149,
+"document": "Vinogradova2022",
+"start": 0,
+"end": 1246,
+"codes": [
+"self-regulation",
+"questionnaire",
+"anova",
+"reliability",
+"correlation",
+"non-technical skill",
+"transversal competency",
+"statistical analysis",
+"measurement instrument",
+"russia",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 150,
+"document": "Huang2015",
+"start": 0,
+"end": 1237,
+"codes": [
+"background questionnaire",
+"systems thinking questionnaire",
+"seda",
+"validity testing",
+"quantitative analysis",
+"qualitative analysis",
+"systems thinking skill",
+"problem-solving",
+"communication",
+"data usage",
+"design",
+"cross-comparison",
+"quantitative method",
+"qualitative method",
+"questionnaire",
+"diagnostics activity"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 151,
+"document": "Danielsiek2017",
+"start": 0,
+"end": 746,
+"codes": [
+"instrument",
+"uta training",
+"psychometric scale",
+"positive effect",
+"teaching belief",
+"self-efficacy",
+"pilot study",
+"institutional analysis",
+"institutional distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 152,
+"document": "Lee2025b",
+"start": 0,
+"end": 1349,
+"codes": [
+"measurement instrument",
+"ic-pbl",
+"engineering education",
+"validity",
+"reliability",
+"cfa",
+"sem",
+"engineering problem solving",
+"communication",
+"collaboration",
+"self-leadership",
+"construct validity",
+"scale",
+"multi-institutional",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 153,
+"document": "Lee2025b",
+"start": 1350,
+"end": 2146,
+"codes": [
+"ic-pbl outcomes scale",
+"competency measurement",
+"scale",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 154,
+"document": "Hong2015",
+"start": 0,
+"end": 1365,
+"codes": [
+"artid",
+"self-reporting questionnaire",
+"reflection",
+"reliability",
+"validity",
+"formative test",
+"design problem-solving",
+"reflective thinking",
+"learning",
+"performance",
+"iterative test",
+"reliability analysis",
+"validity analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 155,
+"document": "Quintero2017",
+"start": 0,
+"end": 1041,
+"codes": [
+"questionnaire",
+"generic competence",
+"critical thinking",
+"quantitative",
+"qualitative",
+"autonomy",
+"participation",
+"communication",
+"mixed-method",
+"bogotá",
+"colombia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 156,
+"document": "Cruz2024",
+"start": 0,
+"end": 1389,
+"codes": [
+"empathy rubric",
+"hdstem course",
+"interrater reliability",
+"empathetic growth",
+"empathy",
+"content analysis",
+"discourse analysis",
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 157,
+"document": "Cruz2024",
+"start": 1390,
+"end": 2070,
+"codes": [
+"empathy",
+"humanitarian skill"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 158,
+"document": "Lamada2026",
+"start": 0,
+"end": 1423,
+"codes": [
+"questionnaire",
+"non-technical skill",
+"statistical significance",
+"engagement",
+"non-technical competency",
+"linear regression",
+"impact analysis",
+"structured questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 159,
+"document": "Lamada2026",
+"start": 1424,
+"end": 2093,
+"codes": [
+"communication",
+"collaboration",
+"problem solving",
+"creativity"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 160,
+"document": "Hwang2022",
+"start": 0,
+"end": 1332,
+"codes": [
+"soft skill",
+"empathy",
+"survey",
+"scale",
+"korea"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 161,
+"document": "Hwang2022",
+"start": 1333,
+"end": 1572,
+"codes": [
+"soft skill",
+"empathy",
+"integration attitude"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 162,
+"document": "QuirozGonzalez2025",
+"start": 0,
+"end": 1270,
+"codes": [
+"gamified practice",
+"tmms-24",
+"perception survey",
+"statistical significance",
+"emotional intelligence",
+"descriptive analysis",
+"wilcoxon test",
+"sociodemographic data sheet",
+"pereira"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 163,
+"document": "Zhang2026d",
+"start": 0,
+"end": 1487,
+"codes": [
+"china",
+"double first-class university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 164,
+"document": "Misal2026",
+"start": 0,
+"end": 1205,
+"codes": [
+"concept inventory",
+"controller design skill",
+"transfer problem",
+"improvement",
+"statistical significance",
+"ancova",
+"conceptual understanding",
+"statistical analysis",
+"assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 165,
+"document": "Riggs2016",
+"start": 0,
+"end": 1362,
+"codes": [
+"rubric",
+"validation",
+"engineering design",
+"retention",
+"modeling ability",
+"comparison",
+"engineering skill",
+"functional modeling",
+"analysis",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 166,
+"document": "Berdanier2018",
+"start": 0,
+"end": 1490,
+"codes": [
+"writing scale",
+"conception",
+"processe",
+"self-efficacy",
+"descriptive statistics",
+"pearson correlation",
+"scale factor",
+"writing self-efficacy",
+"writing processe",
+"analysis method",
+"united state",
+"research-intensive university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 167,
+"document": "Vidal2021",
+"start": 0,
+"end": 1024,
+"codes": [
+"likert-scale",
+"questionnaire",
+"validation",
+"deficiency",
+"methodological competency",
+"data interpretation",
+"result analysis",
+"competency analysis",
+"document review",
+"colombia",
+"valledupar"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 168,
+"document": "Pinto2025",
+"start": 0,
+"end": 1167,
+"codes": [
+"gspq-cl",
+"validation",
+"adaptation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 169,
+"document": "Ishikawa2025",
+"start": 0,
+"end": 1126,
+"codes": [
+"likert-scale",
+"agreement scale",
+"self-efficacy",
+"intent to continue",
+"pre-post survey",
+"comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 170,
+"document": "Endryansyah2025",
+"start": 0,
+"end": 1400,
+"codes": [
+"automation studio",
+"critical thinking assessment",
+"electrical engineering",
+"content validation",
+"construct validity",
+"reliability",
+"cronbach's alpha",
+"critical thinking",
+"logic control system",
+"quantitative methodology",
+"statistical analysis",
+"multiple-choice instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 171,
+"document": "Prasetya2025",
+"start": 0,
+"end": 1417,
+"codes": [
+"pepa",
+"project-based learning",
+"soft skill",
+"validity",
+"expert evaluation",
+"validation score",
+"communication",
+"teamwork",
+"problem-solving",
+"descriptive statistics",
+"inferential statistics",
+"qualitative technique",
+"likert-scale",
+"structured observation",
+"interview",
+"yogyakarta",
+"indonesia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 172,
+"document": "Prathoomthong2025",
+"start": 0,
+"end": 1376,
+"codes": [
+"skill training kit",
+"instructional manual",
+"work checklist",
+"performance test",
+"competency test",
+"satisfaction questionnaire",
+"descriptive statistics",
+"data analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 173,
+"document": "Prathoomthong2025",
+"start": 1377,
+"end": 2064,
+"codes": [
+"professional competency"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 174,
+"document": "Mahatanankoon2025",
+"start": 0,
+"end": 1341,
+"codes": [
+"cpe scale",
+"learning strategy",
+"it student",
+"validity",
+"predictive validity",
+"self-efficacy",
+"programming skill",
+"cognitive engagement",
+"analysis",
+"visualization",
+"measurement analysis",
+"validity test",
+"scale",
+"cpe"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 175,
+"document": "Kwateng2026",
+"start": 0,
+"end": 1444,
+"codes": [
+"pre-/post-test",
+"competency rubrics",
+"likert-scale survey",
+"knowledge acquisition",
+"practical skill",
+"motivation",
+"troubleshooting",
+"systems thinking",
+"collaboration",
+"remote laboratory skill",
+"mixed-method",
+"quasi-experimental",
+"quantitative",
+"qualitative",
+"test",
+"rubrics",
+"survey",
+"ghana",
+"engineering education"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 176,
+"document": "Rijanto2026",
+"start": 0,
+"end": 1465,
+"codes": [
+"soft skills instrument",
+"hard skills instrument",
+"reliability coefficient",
+"measurement property",
+"electrical fundamental",
+"professional ethics",
+"teamwork",
+"descriptive statistics",
+"correlation",
+"regression",
+"manova",
+"sem",
+"questionnaire",
+"scale",
+"indonesia",
+"universitas negeri surabaya",
+"reliability variation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 177,
+"document": "Rijanto2026",
+"start": 1466,
+"end": 2523,
+"codes": [
+"programming",
+"hard skill",
+"problem-solving",
+"critical thinking",
+"sem",
+"influence analysis",
+"indonesia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 178,
+"document": "PAUL2018",
+"start": 0,
+"end": 1376,
+"codes": [
+"self-efficacy instrument",
+"engineering student",
+"measurement analysis",
+"score difference",
+"data analysis",
+"factor analysis",
+"self-efficacy",
+"instrument",
+"texa",
+"geographical focus",
+"score variation",
+"measurement property"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 179,
+"document": "Cico2021",
+"start": 0,
+"end": 1409,
+"codes": [
+"questionnaire",
+"berkeley innovation index",
+"interview",
+"focus group",
+"perceived challenge",
+"technical skill",
+"soft skill",
+"project management",
+"startup formation",
+"design-based research"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 180,
+"document": "DiazMartinez2026",
+"start": 0,
+"end": 1338,
+"codes": [
+"music model",
+"mdi-ee",
+"motivational dimension",
+"significant increase",
+"pre/post design",
+"institutional constraint",
+"motivational inventory"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 181,
+"document": "Regnault2025",
+"start": 0,
+"end": 1403,
+"codes": [
+"validated scale",
+"entrepreneurial competency",
+"measurement property",
+"attitude",
+"norm",
+"control",
+"intention",
+"technical-business competency",
+"interpersonal skill",
+"survey",
+"statistical analysis",
+"interaction effect",
+"scale",
+"ecuador"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 182,
+"document": "Chedru2023",
+"start": 0,
+"end": 932,
+"codes": [
+"mpq",
+"e-cq",
+"intercultural competence",
+"questionnaire",
+"scale",
+"france"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 183,
+"document": "SHA2023",
+"start": 0,
+"end": 1186,
+"codes": [
+"interview",
+"questionnaire",
+"exam score",
+"failure rate",
+"problem-solving",
+"communication",
+"teamwork",
+"time management",
+"teacher interaction",
+"quasi-experimental",
+"mixed method"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 184,
+"document": "GarayRondero2026",
+"start": 0,
+"end": 982,
+"codes": [
+"ecomplex rubric",
+"subcompetency",
+"systemic thinking",
+"critical thinking",
+"scientific thinking",
+"faculty observation",
+"descriptive statistics",
+"qualitative feedback",
+"transversal competency",
+"complex-thinking",
+"methodological triangulation",
+"assessment method",
+"analysis",
+"rubric",
+"observation",
+"mexico",
+"spain",
+"international collaboration"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 185,
+"document": "WilliamAtehortuaMosquera2025",
+"start": 0,
+"end": 1476,
+"codes": [
+"likert-type instrument",
+"ers competency",
+"engineering student",
+"factor analysis",
+"model validity",
+"internal consistency",
+"ethics",
+"sustainability",
+"social responsibility",
+"exploratory factor analysis",
+"confirmatory factor analysis",
+"reliability analysis",
+"colombia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 186,
+"document": "Budhyani2025",
+"start": 0,
+"end": 1335,
+"codes": [
+"questionnaire",
+"dms",
+"dts",
+"statistical improvement",
+"decision-making skill",
+"design thinking skill",
+"culturally responsive decision-making",
+"quantitative analysis",
+"descriptive statistics",
+"manova",
+"structured questionnaire",
+"bali",
+"vocational school",
+"cultural diversity"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 187,
+"document": "Chakraborty2024",
+"start": 0,
+"end": 1466,
+"codes": [
+"academic procrastination",
+"engineering self-efficacy",
+"academic inertia",
+"inspiration",
+"exploratory factor analysis",
+"reliability analysis",
+"confirmatory factor analysis",
+"spss",
+"exploratory analysis",
+"confirmatory analysis",
+"scale",
+"india",
+"punjab",
+"lovely professional university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 188,
+"document": "Singh2026",
+"start": 0,
+"end": 1297,
+"codes": [
+"critical thinking questionnaire",
+"validation",
+"critical thinking score",
+"ai usage frequency",
+"critical thinking",
+"independent-samples t-test",
+"score comparison",
+"structured survey",
+"questionnaire",
+"india",
+"engineering student"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 189,
+"document": "Singh2026",
+"start": 1298,
+"end": 1530,
+"codes": [
+"india"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 190,
+"document": "Li2026b",
+"start": 0,
+"end": 1290,
+"codes": [
+"competency assessment scale",
+"evaluation model",
+"efficacy",
+"user experience",
+"competence gain",
+"dual-layer model",
+"quantitative evaluation",
+"assessment scale",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 191,
+"document": "Li2026b",
+"start": 1291,
+"end": 1852,
+"codes": [
+"tool development",
+"core competency",
+"design education",
+"usability",
+"effectiveness",
+"spatial form generation",
+"dynamic visual expression"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 192,
+"document": "Lin2026a",
+"start": 0,
+"end": 1276,
+"codes": [
+"questionnaire",
+"sustainability literacy",
+"validation",
+"sem",
+"neural network",
+"analysis",
+"malaysia",
+"mtun"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 193,
+"document": "Lin2026a",
+"start": 1277,
+"end": 2012,
+"codes": [
+"analytical approache",
+"sem",
+"neural network",
+"developing country",
+"malaysia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 194,
+"document": "Morosanova2025",
+"start": 0,
+"end": 1455,
+"codes": [
+"self-regulation",
+"stress measurement",
+"questionnaire",
+"stress level",
+"examination performance",
+"comparative analysis",
+"stress-academic performance",
+"scale",
+"russia",
+"moscow"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 195,
+"document": "Verdin2017",
+"start": 0,
+"end": 1497,
+"codes": [
+"survey instrument",
+"engineering identity",
+"measurement invariance",
+"factor structure",
+"confirmatory factor analysis",
+"united state",
+"four institution",
+"measurement variation",
+"weak invariance"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 196,
+"document": "Suasnavas2022",
+"start": 0,
+"end": 1227,
+"codes": [
+"instrument validation",
+"critical thinking",
+"engineering student",
+"reliability",
+"validity",
+"cronbach's alpha",
+"programming skill",
+"technical ability",
+"innovative alternative",
+"measurement analysis",
+"reliability assessment",
+"validity assessment",
+"assessment instrument",
+"self-perception",
+"public university",
+"geographical context"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 197,
+"document": "Avedoy2026",
+"start": 0,
+"end": 1320,
+"codes": [
+"rubric",
+"competency assessment",
+"engineering student",
+"content validity",
+"cvc value",
+"excellent",
+"magnetism",
+"technical competency",
+"expert judgment",
+"cvc calculation",
+"measurement analysis",
+"measurement instrument",
+"mexico",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 198,
+"document": "Chakraborty2026",
+"start": 1324,
+"end": 2083,
+"codes": [
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 199,
+"document": "KulturelKonak2019",
+"start": 0,
+"end": 1480,
+"codes": [
+"instrument",
+"global awareness",
+"model of domain learning",
+"knowledge improvement",
+"strategic processing",
+"interest",
+"measurement analysis",
+"united state",
+"geographical focus"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 200,
+"document": "Lye2022",
+"start": 0,
+"end": 1472,
+"codes": [
+"teique-sf",
+"pcq",
+"measurement level",
+"score range",
+"emotional intelligence",
+"psychological capital",
+"multiple linear regression",
+"predictive analysis",
+"questionnaire",
+"malaysia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 201,
+"document": "He2025",
+"start": 0,
+"end": 1351,
+"codes": [
+"practical ability",
+"system design",
+"problem solving"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 202,
+"document": "Durrani2025",
+"start": 0,
+"end": 1342,
+"codes": [
+"likert scale",
+"arcs model",
+"motivation",
+"statistical significance",
+"effect size",
+"arcs construct",
+"pre-test/post-test",
+"quantitative analysis",
+"survey data",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 203,
+"document": "Durrani2025",
+"start": 1343,
+"end": 1583,
+"codes": [
+"assessment framework",
+"curriculum modernization",
+"robust framework",
+"lack of evidence"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 204,
+"document": "Pearce2015",
+"start": 0,
+"end": 1465,
+"codes": [
+"assessment instrument",
+"constructed response task",
+"vocational competency",
+"validity",
+"reliability",
+"inter-rater reliability",
+"engineering thinking",
+"domain-specific competence",
+"non-technical competency",
+"engineering practice",
+"scoring rubrics",
+"international participation",
+"9 country"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 205,
+"document": "EnriquezGavilan2025",
+"start": 0,
+"end": 1464,
+"codes": [
+"questionnaire",
+"scale",
+"research attitude",
+"autonomous learning",
+"descriptive statistics",
+"correlation",
+"regression",
+"affective",
+"cognitive",
+"behavioral"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 206,
+"document": "EnriquezGavilan2025",
+"start": 1465,
+"end": 2246,
+"codes": [
+"variance",
+"research attitude",
+"autonomous learning",
+"regression analysis",
+"relationship"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 207,
+"document": "Husna2025",
+"start": 0,
+"end": 1474,
+"codes": [
+"augmented reality",
+"e-module",
+"electromagnetic induction",
+"validation",
+"practicality",
+"effectiveness",
+"critical thinking",
+"expert validation",
+"practicality assessment",
+"effectiveness evaluation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 208,
+"document": "Loo2025",
+"start": 0,
+"end": 1302,
+"codes": [
+"genai",
+"aa",
+"cbl",
+"competency",
+"performance gain",
+"quantitative analysis",
+"examination mark",
+"embedded system",
+"design competency",
+"critical thinking",
+"practical application",
+"knowledge construction",
+"performance metrics",
+"framework",
+"authentic assessment",
+"challenge-based learning"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 209,
+"document": "Loo2025",
+"start": 1303,
+"end": 1822,
+"codes": [
+"survey response",
+"statistical significance",
+"efficacy",
+"embedded system",
+"genai proficiency",
+"higher-order thinking",
+"survey",
+"likert scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 210,
+"document": "Sha2024",
+"start": 0,
+"end": 1162,
+"codes": [
+"quasi-experimental",
+"quantitative",
+"qualitative",
+"psychological scale",
+"structured interview"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 211,
+"document": "GuajardoCuellar2025",
+"start": 0,
+"end": 1391,
+"codes": [
+"experiential tool",
+"scaled structure",
+"measurement instrument",
+"reaction force",
+"moment",
+"static equilibrium",
+"experimental validation",
+"prototype measurement"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 212,
+"document": "GuajardoCuellar2025",
+"start": 1392,
+"end": 2289,
+"codes": [
+"intrinsic motivation inventory",
+"competency development",
+"positive perception",
+"motivation evidence",
+"analysis",
+"modeling",
+"system",
+"observation",
+"prototype assessment",
+"survey",
+"validated instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 213,
+"document": "Erlyana2026",
+"start": 0,
+"end": 1482,
+"codes": [
+"cat",
+"sus",
+"creativity assessment",
+"usability measurement",
+"effect size",
+"creativity",
+"quasi-experimental",
+"predictive analytics",
+"random forest",
+"assessment technique",
+"usability scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 214,
+"document": "RodriguezCalderon2026",
+"start": 0,
+"end": 1196,
+"codes": [
+"survey",
+"likert scale",
+"student satisfaction",
+"professional competency",
+"average score",
+"positive feedback",
+"sentiment analysis",
+"correlation analysis",
+"perception of usefulness",
+"mexico",
+"tecnológico de monterrey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 215,
+"document": "Syahmaidi2019",
+"start": 0,
+"end": 1356,
+"codes": [
+"questionnaire",
+"competence level",
+"pedagogical competence",
+"needs analysis",
+"descriptive statistics",
+"indonesia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 216,
+"document": "Nagai2021",
+"start": 0,
+"end": 1392,
+"codes": [
+"concept inventory",
+"scrum",
+"competency",
+"item response theory",
+"measurement property",
+"guessing",
+"difficulty",
+"discriminant",
+"teamwork",
+"agility",
+"measurement analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 217,
+"document": "Nagai2021",
+"start": 1393,
+"end": 1755,
+"codes": [
+"scrum concept inventory",
+"engineering student",
+"concept inventory"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 218,
+"document": "Zavala2026",
+"start": 0,
+"end": 1206,
+"codes": [
+"instrument",
+"validation",
+"quantitative",
+"technical competency",
+"abet outcome",
+"efficacy",
+"transversal competency",
+"self-efficacy",
+"real-world engagement",
+"analysis",
+"reliability",
+"correlation",
+"scale",
+"latin america",
+"geographical distribution",
+"tec de monterrey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 219,
+"document": "Zavala2026",
+"start": 1207,
+"end": 1634,
+"codes": [
+"measurement tool",
+"quality assurance",
+"latin america"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 220,
+"document": "KUHN2022",
+"start": 0,
+"end": 1300,
+"codes": [
+"ambassador questionnaire",
+"professional development",
+"engineering student",
+"construct validity",
+"internal consistency",
+"factor analyse",
+"reliability",
+"measurement analysis",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 221,
+"document": "Phillips2019a",
+"start": 0,
+"end": 1489,
+"codes": [
+"em-psi",
+"assessment tool",
+"validation",
+"internal reliability",
+"cronbach's alpha",
+"problem-solving ability",
+"statistical analysis",
+"wald anova",
+"post-hoc test",
+"survey",
+"modified inventory"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 222,
+"document": "Phillips2019a",
+"start": 1490,
+"end": 1830,
+"codes": [
+"em-psi",
+"assessment tool",
+"problem-solving"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 223,
+"document": "AlvarezCastillo2022",
+"start": 0,
+"end": 1325,
+"codes": [
+"questionnaire",
+"assessment",
+"validation",
+"effectiveness",
+"polymer science",
+"processing technique",
+"motivation",
+"engagement",
+"feedback",
+"comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 224,
+"document": "Mokarami2019",
+"start": 0,
+"end": 1314,
+"codes": [
+"tool development",
+"assessment",
+"occupational health",
+"iran"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 225,
+"document": "Mokarami2019",
+"start": 1315,
+"end": 2765,
+"codes": [
+"evaluation tool",
+"educational objective",
+"management skill",
+"entrepreneurship competency",
+"personal skill",
+"iran",
+"shahroud university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 226,
+"document": "Mokarami2019",
+"start": 2766,
+"end": 4233,
+"codes": [
+"questionnaire",
+"competency",
+"engineering",
+"validity",
+"reliability",
+"measurement property",
+"analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 227,
+"document": "Mokarami2019",
+"start": 4234,
+"end": 5682,
+"codes": [
+"questionnaire",
+"occupational health",
+"safety engineering",
+"content validity",
+"reliability",
+"psychometric property",
+"educational objective",
+"management skill",
+"professional competency",
+"personal skill",
+"entrepreneurship",
+"reliability coefficient",
+"test-retest",
+"iran"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 228,
+"document": "Mokarami2019",
+"start": 5683,
+"end": 5970,
+"codes": [
+"tool",
+"psychometric property",
+"occupational health",
+"safety engineering",
+"empirical evidence"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 229,
+"document": "FloresRivera2026",
+"start": 0,
+"end": 1066,
+"codes": [
+"sustainability questionnaire",
+"non-parametric analysis",
+"statistical method",
+"proecological behavior",
+"frugality",
+"equity",
+"altruism",
+"quasi-experimental design",
+"pretest-posttest",
+"non-parametric test",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 230,
+"document": "Reichert2025",
+"start": 0,
+"end": 1481,
+"codes": [
+"gsr",
+"technical skill",
+"creative engagement",
+"motivation",
+"self-confidence",
+"measurement evidence",
+"survey",
+"competency",
+"complex system",
+"practical relevance",
+"measurement analysis",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 231,
+"document": "Li2026e",
+"start": 0,
+"end": 1386,
+"codes": [
+"ai literacy",
+"training programme",
+"engineering",
+"creativity assessment",
+"interaction quality",
+"psychological outcome",
+"metacognitive regulation",
+"prompt optimization",
+"quasi-experimental design",
+"comparative analysis",
+"validated scale",
+"system logs"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 232,
+"document": "Li2026e",
+"start": 1387,
+"end": 1782,
+"codes": [
+"critical interaction",
+"self-efficacy",
+"cognitive load"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 233,
+"document": "Velarde2024",
+"start": 0,
+"end": 1414,
+"codes": [
+"self-executing notebook",
+"matlab live editor",
+"autonomous learning",
+"analog communication",
+"exercise",
+"matlab grader"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 234,
+"document": "Velarde2024",
+"start": 1415,
+"end": 2111,
+"codes": [
+"rubrics",
+"self-executing notebook",
+"learning outcome",
+"student satisfaction",
+"content evaluation",
+"autonomous learning",
+"generic competency",
+"iterative assessment",
+"teaching-learning cycle"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 235,
+"document": "Tubbs2025",
+"start": 0,
+"end": 1373,
+"codes": [
+"innovation efficacy scale",
+"biomedical engineering",
+"scale",
+"innovation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 236,
+"document": "Tubbs2025",
+"start": 1374,
+"end": 2802,
+"codes": [
+"survey",
+"innovation self-efficacy",
+"positive trend",
+"leadership skill",
+"critical thinking",
+"problem-solving",
+"innovation",
+"comparative analysis",
+"self-efficacy score"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 237,
+"document": "Tubbs2025",
+"start": 2803,
+"end": 3499,
+"codes": [
+"innovation self-efficacy",
+"statistical significance"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 238,
+"document": "AlShuaili2025",
+"start": 0,
+"end": 1379,
+"codes": [
+"questionnaire",
+"vocational skill",
+"technical skill",
+"labor market alignment",
+"skill level",
+"statistical analysis",
+"correlation",
+"engineering student",
+"descriptive statistics",
+"t-test",
+"anova",
+"oman",
+"vocational college"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 239,
+"document": "AlShuaili2025",
+"start": 1380,
+"end": 1863,
+"codes": [
+"oman"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 240,
+"document": "Terry2025",
+"start": 0,
+"end": 1408,
+"codes": [
+"creativity",
+"critical thinking",
+"problem-solving",
+"leadership"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 241,
+"document": "Terry2025",
+"start": 1409,
+"end": 2808,
+"codes": [
+"cd survey",
+"ise scale",
+"survey",
+"statistical analysis",
+"innovation",
+"problem solving",
+"psychological discomfort",
+"creativity",
+"resilience",
+"correlation",
+"regression",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 242,
+"document": "Abdullah2017",
+"start": 0,
+"end": 1399,
+"codes": [
+"rasch scale",
+"competency measurement",
+"reliability",
+"uni-dimensionality",
+"misfit item",
+"basic electricity",
+"circuit knowledge",
+"problem solving",
+"rasch model",
+"analysis",
+"performance scale",
+"malaysia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 243,
+"document": "Abdullah2017",
+"start": 1400,
+"end": 1576,
+"codes": [
+"scale",
+"electricity skill"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 244,
+"document": "Scharf2014",
+"start": 0,
+"end": 1214,
+"codes": [
+"diagnostic essay",
+"writing skill",
+"information literacy",
+"research skill",
+"rubric",
+"multiple reader",
+"interrater reliability",
+"constructed-response"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 245,
+"document": "Catena2026",
+"start": 0,
+"end": 1457,
+"codes": [
+"likert-scale",
+"identity framework",
+"physics",
+"validity",
+"structural equation modeling",
+"identity",
+"interest",
+"recognition",
+"self-efficacy",
+"multigroup analysis",
+"survey",
+"italy",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 246,
+"document": "Rizwan2021",
+"start": 0,
+"end": 980,
+"codes": [
+"likert scale",
+"questionnaire",
+"employability skill",
+"reliability",
+"gap analysis",
+"statistical test",
+"technical capability",
+"student perception",
+"communication skill",
+"interpersonal skill",
+"creativity",
+"reliability check",
+"saudi arabia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 247,
+"document": "Kotla2025",
+"start": 0,
+"end": 1476,
+"codes": [
+"survey instrument",
+"entrepreneurial mindset",
+"connection",
+"creating value",
+"confirmatory factor analysis",
+"empirical evidence",
+"transversal competency",
+"exploratory factor analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 248,
+"document": "Kotla2025",
+"start": 1477,
+"end": 2795,
+"codes": [
+"survey instrument",
+"entrepreneurial mindset",
+"efa",
+"cfa",
+"cohort",
+"assessment tool"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 249,
+"document": "GarciaHuertes2025",
+"start": 0,
+"end": 1344,
+"codes": [
+"genai",
+"assessment tool",
+"challenge-based education",
+"hypothesis validation",
+"student reflection",
+"rubric-based assessment",
+"faculty evaluation",
+"rubrics",
+"assessment instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 250,
+"document": "Oliveira2014",
+"start": 0,
+"end": 784,
+"codes": [
+"self-efficacy",
+"questionnaire",
+"score",
+"comparison",
+"experimental group",
+"control group",
+"score comparison",
+"pre-post analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 251,
+"document": "Novianti2025",
+"start": 0,
+"end": 1483,
+"codes": [
+"questionnaire",
+"esp",
+"industrial engineering",
+"descriptive statistics",
+"empirical evidence",
+"technical literature",
+"negotiation",
+"technical communication",
+"documentation",
+"report writing",
+"statistical method",
+"data analysis",
+"measurement instrument",
+"indonesia",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 252,
+"document": "Ye2026",
+"start": 0,
+"end": 1324,
+"codes": [
+"safety risk identification",
+"hazard control",
+"emergency decision-making"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 253,
+"document": "SanSebastian2026",
+"start": 0,
+"end": 1481,
+"codes": [
+"questionnaire",
+"technical rubric",
+"self-efficacy",
+"intrinsic motivation",
+"perceived competence",
+"engagement",
+"conceptual understanding",
+"performance metrics",
+"critical dimension identification",
+"calculation accuracy",
+"functional dimensioning",
+"iso 286 fit specification",
+"quasi-experimental design",
+"comparative analysis",
+"performance outcome",
+"motivational outcome"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 254,
+"document": "Truyol2025",
+"start": 1422,
+"end": 2799,
+"codes": [
+"developmental leadership questionnaire",
+"leadership characteristics",
+"relationship",
+"self-perception",
+"leadership skill",
+"path analysis",
+"direct relationship",
+"indirect relationship",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 255,
+"document": "Sinche2024",
+"start": 0,
+"end": 1436,
+"codes": [
+"platrob",
+"educational platform",
+"robotics",
+"ai",
+"system integration",
+"mechanics",
+"electronics",
+"programming"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 256,
+"document": "Sinche2024",
+"start": 1437,
+"end": 2195,
+"codes": [
+"questionnaire",
+"observation chart",
+"survey",
+"ground vehicle configuration",
+"robotics technology",
+"programming",
+"ai concept",
+"system-thinking",
+"collaboration"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 257,
+"document": "Liu2026b",
+"start": 0,
+"end": 1384,
+"codes": [
+"course project score",
+"industry competency test",
+"skill questionnaire",
+"performance improvement",
+"industry matching",
+"learning barrier",
+"technical proficiency",
+"skill application",
+"cognitive competence",
+"industrial adaptability",
+"mixed-method",
+"statistical analysis",
+"qualitative insight",
+"questionnaire",
+"project score",
+"competency test",
+"guangzhou",
+"china"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 258,
+"document": "Iskandar2025",
+"start": 0,
+"end": 1335,
+"codes": [
+"questionnaire",
+"validity",
+"reliability",
+"content validity",
+"cronbach's alpha",
+"technical skill",
+"generative ai",
+"psychological preparedness",
+"reliability analysis",
+"indonesia",
+"unne"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 259,
+"document": "Iskandar2025",
+"start": 1336,
+"end": 2012,
+"codes": [
+"ethical application",
+"responsible use",
+"content accuracy",
+"data safeguarding"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 260,
+"document": "SarppaRaje2025",
+"start": 0,
+"end": 968,
+"codes": [
+"rubric",
+"hots",
+"quantitative analysis",
+"statistical evidence",
+"problem-solving",
+"critical thinking",
+"creativity",
+"collaboration",
+"mixed-method",
+"pre-and post-test",
+"control group"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 261,
+"document": "SimmonsPE2025",
+"start": 0,
+"end": 1491,
+"codes": [
+"comm-flow",
+"self-determination theory",
+"communication",
+"self-determined communication",
+"adaptation framework",
+"validation",
+"structured step",
+"diagnostic tool",
+"bpns-g scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 262,
+"document": "SimmonsPE2025",
+"start": 1492,
+"end": 2856,
+"codes": [
+"comm-flow",
+"communication assessment",
+"pilot testing",
+"feedback",
+"engagement",
+"communication",
+"transversal competency",
+"analysis",
+"questionnaire",
+"tool"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 263,
+"document": "Lu2026",
+"start": 0,
+"end": 1423,
+"codes": [
+"eps self-efficacy scale",
+"rubric",
+"self-efficacy",
+"performance evaluation",
+"content development",
+"organizational structure",
+"delivery technique",
+"quasi-experimental design",
+"pre-test",
+"post-test",
+"self-efficacy scale",
+"performance rubric",
+"taiwan"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 264,
+"document": "CAZARINIFELICIO2018",
+"start": 0,
+"end": 1420,
+"codes": [
+"rubrics",
+"questionnaire",
+"competency assessment",
+"validity",
+"reliability",
+"expert evaluation",
+"comparison",
+"model validation",
+"são paulo",
+"brazil"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 265,
+"document": "Fogg2026",
+"start": 0,
+"end": 1145,
+"codes": [
+"likert scale",
+"assessment",
+"engineering student",
+"self-efficacy",
+"interactive learning",
+"empirical evidence",
+"problem-solving",
+"confidence",
+"checkpoint",
+"performance",
+"measurement instrument",
+"rural university",
+"geographical context"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 266,
+"document": "Lu2025",
+"start": 0,
+"end": 1322,
+"codes": [
+"validated scale",
+"ipe awareness",
+"cultural confidence",
+"critical thinking",
+"statistical evidence",
+"improvement",
+"statistical analysis",
+"pre-post intervention",
+"t-test",
+"ancova",
+"scale",
+"validated"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 267,
+"document": "Lu2025",
+"start": 1323,
+"end": 1603,
+"codes": [
+"national identity",
+"crosscultural competence"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 268,
+"document": "Ramos2025",
+"start": 0,
+"end": 1467,
+"codes": [
+"rubric",
+"technical writing",
+"performance assessment",
+"improvement",
+"effectiveness",
+"assessment",
+"objective formulation",
+"textual structure",
+"stylistic precision",
+"communication skill",
+"procedural guideline",
+"quantitative approach",
+"pre-post test",
+"group comparison",
+"measurement instrument",
+"peru",
+"geographical focus"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 269,
+"document": "Waleeittipat2025",
+"start": 0,
+"end": 1456,
+"codes": [
+"questionnaire",
+"work skill",
+"validation",
+"validity",
+"reliability",
+"ioc",
+"cronbach's alpha",
+"measurement analysis",
+"measurement instrument",
+"thailand",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 270,
+"document": "Waleeittipat2025",
+"start": 1457,
+"end": 2856,
+"codes": [
+"confirmatory factor analysis",
+"measurement invariance",
+"descriptive statistics",
+"communication",
+"management",
+"learning",
+"leadership",
+"digital",
+"adaptability",
+"critical thinking",
+"creative thinking",
+"manova",
+"thailand",
+"variation",
+"different construct",
+"fields of study"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 271,
+"document": "Waleeittipat2025",
+"start": 2857,
+"end": 4327,
+"codes": [
+"thailand"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 272,
+"document": "Waleeittipat2025",
+"start": 4328,
+"end": 5335,
+"codes": [
+"communication",
+"management",
+"leadership",
+"learning",
+"digital",
+"adaptability",
+"critical thinking",
+"creative thinking"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 273,
+"document": "Kwaczala2025",
+"start": 0,
+"end": 1469,
+"codes": [
+"pitch worksheet",
+"evaluation rubric",
+"performance evaluation",
+"communication skill",
+"value creation",
+"identity articulation",
+"faculty evaluation",
+"rubric scoring",
+"worksheet",
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 274,
+"document": "Kwaczala2025",
+"start": 1470,
+"end": 2267,
+"codes": [
+"pitch rubric",
+"survey",
+"communication skill",
+"entrepreneurial mindset",
+"interrater reliability",
+"ai evaluation",
+"faculty feedback",
+"technical content",
+"comparison",
+"ai validation",
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 275,
+"document": "Cortazar2025",
+"start": 0,
+"end": 1473,
+"codes": [
+"pre-post survey",
+"self-efficacy",
+"likert scale",
+"exploratory factor analysis",
+"variance",
+"dimension",
+"teamwork",
+"self-learning",
+"latin america"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 276,
+"document": "Cortazar2025",
+"start": 1474,
+"end": 2201,
+"codes": [
+"statistical significance",
+"pre-post measurement",
+"competency improvement",
+"problem solving",
+"cooperation",
+"anova",
+"measurement analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 277,
+"document": "Pawar2026b",
+"start": 0,
+"end": 1426,
+"codes": [
+"abl framework",
+"rubric assessment",
+"course outcome analysis",
+"performance evaluation",
+"student feedback",
+"outcome analysis",
+"conceptual clarity",
+"design competency",
+"manufacturing process",
+"engagement",
+"hands-on skill",
+"criterion-referenced assessment",
+"outcome comparison",
+"rubrics",
+"feedback mechanism"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 278,
+"document": "BHATNAGAR2026",
+"start": 0,
+"end": 1430,
+"codes": [
+"e-ese instrument",
+"engineering student",
+"validity",
+"reliability",
+"searching",
+"planning",
+"marshaling",
+"implementing people",
+"implementing finance",
+"three phase",
+"efa",
+"cfa",
+"survey instrument",
+"e-ese",
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 279,
+"document": "BHATNAGAR2026",
+"start": 1431,
+"end": 1759,
+"codes": [
+"e-ese instrument",
+"engineering education",
+"psychometric property",
+"validity",
+"reliability"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 280,
+"document": "Soule2025",
+"start": 0,
+"end": 1456,
+"codes": [
+"vr tool",
+"syntax tree",
+"interactive learning",
+"engagement",
+"self-efficacy",
+"task completion",
+"score",
+"technical skill",
+"comparative study",
+"qualitative assessment",
+"quantitative comparison",
+"survey",
+"text-based generator"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 281,
+"document": "Choe2025",
+"start": 0,
+"end": 1385,
+"codes": [
+"survey",
+"llm",
+"perception",
+"experience",
+"likert scale",
+"descriptive analysis",
+"t-test",
+"chi-square test",
+"question type",
+"northeast",
+"united state",
+"research 1"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 282,
+"document": "Choe2025",
+"start": 1386,
+"end": 1956,
+"codes": [
+"exploratory factor analysis",
+"self-efficacy",
+"utility value"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 283,
+"document": "Banks2020",
+"start": 0,
+"end": 1411,
+"codes": [
+"funskill",
+"functional thinking",
+"validation",
+"competency",
+"growth",
+"functional aptitude",
+"systems thinking",
+"transversal competency",
+"longitudinal data",
+"analysis",
+"progression",
+"scoring rubrics"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 284,
+"document": "Johnson2025",
+"start": 1226,
+"end": 2707,
+"codes": [
+"experiment design",
+"data analysis",
+"engineering judgment",
+"worksheet",
+"peer evaluation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 285,
+"document": "Johnson2025",
+"start": 2708,
+"end": 3062,
+"codes": [
+"survey",
+"self-efficacy",
+"course experience",
+"effectiveness",
+"evaluation",
+"pre-survey",
+"post-survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 286,
+"document": "MunozVallejos2025",
+"start": 0,
+"end": 1376,
+"codes": [
+"chile"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 287,
+"document": "MunozVallejos2025",
+"start": 1377,
+"end": 2873,
+"codes": [
+"questionnaire",
+"validation",
+"entrepreneurial characteristics",
+"validated",
+"statistical analysis",
+"entrepreneurial skill",
+"entrepreneurial competency",
+"transversal skill",
+"comparative analysis",
+"pre-test",
+"post-test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 288,
+"document": "Ernst2016",
+"start": 0,
+"end": 964,
+"codes": [
+"sel scale",
+"adaptation",
+"internal consistency",
+"cronbach alpha",
+"internal consistency analysis",
+"item-level comparison",
+"scale",
+"sel"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 289,
+"document": "AbigailRojasCastilla2026",
+"start": 0,
+"end": 1240,
+"codes": [
+"questionnaire on ai",
+"university social entrepreneurship questionnaire",
+"correlation",
+"statistical significance",
+"social entrepreneurship",
+"leadership",
+"innovation",
+"value",
+"management",
+"spearman's rho",
+"statistical analysis",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 290,
+"document": "AbigailRojasCastilla2026",
+"start": 1241,
+"end": 1712,
+"codes": [
+"entrepreneurial competency",
+"social impact"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 291,
+"document": "MolinaBarzola2025",
+"start": 0,
+"end": 1277,
+"codes": [
+"rubrics",
+"teaching guide",
+"feedback session",
+"problem identification",
+"viable solution",
+"business model",
+"proposed solution",
+"feasibility",
+"innovation",
+"triple impact",
+"time management",
+"clarity",
+"multidimensional evaluation",
+"mixed method",
+"ecuador"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 292,
+"document": "Ismael2025",
+"start": 0,
+"end": 1392,
+"codes": [
+"adaptability",
+"value creation",
+"stakeholder engagement"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 293,
+"document": "Ismael2025",
+"start": 1393,
+"end": 2033,
+"codes": [
+"survey",
+"eml principle",
+"thematic coding",
+"pattern",
+"insight",
+"value creation",
+"construction",
+"adaptability",
+"problem-solving",
+"analysis",
+"open-ended survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 294,
+"document": "Han2020",
+"start": 0,
+"end": 1376,
+"codes": [
+"scale",
+"teamwork skill",
+"reliability",
+"factor analysis",
+"collaboration",
+"responsibility",
+"listening",
+"adaptability",
+"literature review",
+"survey",
+"republic of korea"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 295,
+"document": "Yellamraju2019",
+"start": 0,
+"end": 1341,
+"codes": [
+"custom-built rubric",
+"habits of mind",
+"transversal competency",
+"manual annotation",
+"data clustering",
+"rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 296,
+"document": "Barria2025",
+"start": 0,
+"end": 1284,
+"codes": [
+"autonomous work",
+"self-management",
+"self-learning"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 297,
+"document": "RockerYoel2022",
+"start": 0,
+"end": 1375,
+"codes": [
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 298,
+"document": "RockerYoel2022",
+"start": 1376,
+"end": 1675,
+"codes": [
+"interpersonal skill"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 299,
+"document": "Shell2014",
+"start": 0,
+"end": 1332,
+"codes": [
+"computational creativity exercise",
+"creative competency",
+"knowledge test",
+"self-efficacy",
+"study time",
+"lack of regulation",
+"surrounding",
+"capturing",
+"challenging",
+"broadening",
+"statistical analysis",
+"f-test",
+"t-test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 300,
+"document": "Whitcomb2019",
+"start": 0,
+"end": 1293,
+"codes": [
+"validated survey",
+"self-efficacy",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 301,
+"document": "Bravo2021",
+"start": 0,
+"end": 1427,
+"codes": [
+"likert-type scale",
+"research competence",
+"technical skill",
+"communicative skill",
+"reliability",
+"cronbach's alpha",
+"one-dimensionality",
+"explained variance",
+"technical competence",
+"research skill",
+"communicative competence",
+"validity",
+"measurement analysis",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 302,
+"document": "Galster2024",
+"start": 0,
+"end": 1412,
+"codes": [
+"measurement instrument",
+"communication skill",
+"conceptual knowledge",
+"skill measurement",
+"statistical significance",
+"meeting communication skill",
+"learning gain",
+"pre-post assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 303,
+"document": "Galster2024",
+"start": 1413,
+"end": 1733,
+"codes": [
+"measurement instrument",
+"communication skill",
+"software engineer",
+"transversal competency"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 304,
+"document": "Sutadji2016",
+"start": 0,
+"end": 1250,
+"codes": [
+"employability skill",
+"questionnaire",
+"validation",
+"validity",
+"manifest variable",
+"employability construct",
+"communication",
+"teamwork",
+"problem-solving",
+"initiative",
+"planning",
+"self-management",
+"learning",
+"technology",
+"safety",
+"personal quality",
+"survey method",
+"data gathering",
+"south sulawesi"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 305,
+"document": "Kittur2020",
+"start": 0,
+"end": 1251,
+"codes": [
+"survey instrument",
+"programming self-efficacy",
+"electrical engineering",
+"content validity",
+"face validity",
+"quantitative method",
+"engineering education",
+"india"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 306,
+"document": "Kittur2020",
+"start": 1252,
+"end": 1814,
+"codes": [
+"factor analysis",
+"regression analysis",
+"statistical significance"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 307,
+"document": "RosasEspinoza2026",
+"start": 0,
+"end": 1451,
+"codes": [
+"questionnaire",
+"likert scale",
+"validation",
+"reliability",
+"descriptive statistics",
+"inferential statistics",
+"spearman's correlation",
+"structured questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 308,
+"document": "WETTSTEIN2024",
+"start": 0,
+"end": 1482,
+"codes": [
+"rubric",
+"technical communication skill",
+"reliability",
+"evaluation",
+"industry comparison",
+"communication skill",
+"engineering practice",
+"validation",
+"score comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 309,
+"document": "Muda2025",
+"start": 0,
+"end": 1354,
+"codes": [
+"p-ct",
+"algorithmic thinking",
+"proficiency level",
+"descriptive result",
+"pseudocode",
+"logic error",
+"algorithmic efficiency",
+"quantitative survey",
+"descriptive statistics",
+"scale",
+"survey",
+"malaysia",
+"community college"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 310,
+"document": "Muda2025",
+"start": 1355,
+"end": 1740,
+"codes": [
+"algorithmic thinking",
+"malaysia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 311,
+"document": "Johannsen2025",
+"start": 0,
+"end": 699,
+"codes": [
+"questionnaire",
+"adaptation",
+"competency assessment",
+"improvement",
+"competency",
+"measurement evidence",
+"self-assessment",
+"semester analysis",
+"measurement instrument",
+"germany",
+"tu berlin"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 312,
+"document": "Gurganus2023",
+"start": 0,
+"end": 1464,
+"codes": [
+"global perspective inventory",
+"assessment tool",
+"statistical support",
+"longitudinal analysis",
+"global perspective",
+"transversal competency",
+"impact assessment",
+"scale",
+"us",
+"portugal"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 313,
+"document": "Fadillah2023",
+"start": 0,
+"end": 1250,
+"codes": [
+"learning media",
+"questionnaire",
+"entrepreneurial competence",
+"indonesia",
+"universitas negeri padang"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 314,
+"document": "Fadillah2023",
+"start": 1251,
+"end": 1870,
+"codes": [
+"learning model",
+"digital system",
+"entrepreneurial competence",
+"learning management system"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 315,
+"document": "Morphew2025",
+"start": 0,
+"end": 1264,
+"codes": [
+"survey",
+"microelectronics",
+"engineering design",
+"quantitative analysis",
+"interest",
+"engagement",
+"self-efficacy",
+"data analytics",
+"modeling",
+"motivation",
+"awareness",
+"transformative experience",
+"retrospective survey",
+"analysis method",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 316,
+"document": "Haryudo2020",
+"start": 0,
+"end": 1433,
+"codes": [
+"competency test model",
+"electrical installation",
+"project learning",
+"validity",
+"reliability",
+"cohen kappa",
+"cognitive skill",
+"psychomotor skill",
+"effective skill",
+"quantitative analysis",
+"effectiveness",
+"inter-reliability",
+"competency test",
+"authentic assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 317,
+"document": "Haryudo2020",
+"start": 1434,
+"end": 1559,
+"codes": [
+"project-based learning",
+"automation competency",
+"test model"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 318,
+"document": "Yodnil2026",
+"start": 0,
+"end": 1418,
+"codes": [
+"curriculum",
+"assessment tool",
+"iot kit",
+"effectiveness",
+"learning improvement",
+"validation",
+"cognitive skill",
+"technical skill",
+"iot system",
+"expert validation",
+"statistical analysis",
+"pre-test/post-test",
+"worksheet",
+"thailand",
+"nakhon sawan"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 319,
+"document": "Cicciarelli2020",
+"start": 0,
+"end": 1387,
+"codes": [
+"survey",
+"self-efficacy",
+"social integration",
+"positive feedback",
+"preparedness",
+"performance",
+"meb performance",
+"social support",
+"literature review",
+"study design"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 320,
+"document": "M2026",
+"start": 0,
+"end": 1222,
+"codes": [
+"conceptual test",
+"design rubrics",
+"statistical task",
+"self-efficacy survey",
+"gain",
+"competency",
+"self-efficacy",
+"experimental design",
+"statistical reasoning",
+"research self-efficacy",
+"quasi-experimental",
+"comparison",
+"test",
+"rubrics",
+"task",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 321,
+"document": "NietoJalil2026b",
+"start": 0,
+"end": 1301,
+"codes": [
+"ai tutor",
+"mathematica",
+"conceptual comprehension",
+"problem-solving",
+"survey",
+"performance test",
+"rubrics",
+"time tracking",
+"prompting analysis",
+"problem-solving efficiency",
+"accuracy",
+"conceptual understanding",
+"prompting quality",
+"quasi-experimental design",
+"performance comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 322,
+"document": "NietoJalil2026b",
+"start": 1302,
+"end": 1537,
+"codes": [
+"critical decision-making",
+"methodological implementation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 323,
+"document": "Lee2020",
+"start": 0,
+"end": 1358,
+"codes": [
+"mlsq",
+"validation",
+"engineering education",
+"self-efficacy",
+"subscale",
+"construct",
+"factor structure",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 324,
+"document": "GalindoCota2025",
+"start": 0,
+"end": 1478,
+"codes": [
+"collaboration",
+"adaptability",
+"teamwork",
+"responsibility",
+"professional growth",
+"feedback",
+"reflective article",
+"qualitative",
+"quantitative"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 325,
+"document": "Tolbert2016",
+"start": 0,
+"end": 1333,
+"codes": [
+"survey",
+"design artifact"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 326,
+"document": "BernalOlvera2024",
+"start": 0,
+"end": 896,
+"codes": [
+"rubric",
+"competency evaluation",
+"cronbach's alpha",
+"pearson coefficient",
+"correlation review",
+"improvement proposal",
+"mexico",
+"low consistency",
+"measurement property"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 327,
+"document": "TulioCanalesChavez2026",
+"start": 0,
+"end": 1325,
+"codes": [
+"professional identity",
+"ethics"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 328,
+"document": "Gray2020",
+"start": 0,
+"end": 1371,
+"codes": [
+"survey",
+"evaluation",
+"competency",
+"self-efficacy",
+"commitment",
+"professional skill",
+"professional development",
+"creativity",
+"quantitative",
+"repeated-measure",
+"scale measure"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 329,
+"document": "Gray2020",
+"start": 1372,
+"end": 2727,
+"codes": [
+"internal reliability",
+"statistical significance",
+"effect size",
+"engineering self-efficacy",
+"tinkering skill",
+"design skill",
+"teamwork",
+"communication",
+"leadership",
+"reliability assessment",
+"statistical analysis",
+"effect size evaluation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 330,
+"document": "Choe2017",
+"start": 0,
+"end": 1497,
+"codes": [
+"survey instrument",
+"engineering identity",
+"research identity",
+"multi-item scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 331,
+"document": "Choe2017",
+"start": 1498,
+"end": 2823,
+"codes": [
+"survey",
+"engineering identity",
+"research identity",
+"competency",
+"factor analysis",
+"correlation analysis",
+"engineering competence",
+"research competence",
+"math/science competence",
+"interpersonal skill competence",
+"exploratory factor analysis",
+"pearson correlation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 332,
+"document": "YeomansGalli2023",
+"start": 0,
+"end": 1486,
+"codes": [
+"validated instrument",
+"geospatial skill",
+"geomatics",
+"topography"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 333,
+"document": "Ilich2026",
+"start": 0,
+"end": 1402,
+"codes": [
+"methodological training",
+"self-assessment questionnaire",
+"critical thinking",
+"emotional competence",
+"conflict management",
+"simulation",
+"role-playing game",
+"ukraine"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 334,
+"document": "Ilich2026",
+"start": 1403,
+"end": 1838,
+"codes": [
+"critical thinking test",
+"adaptation",
+"emotional intelligence",
+"cognitive bias resistance",
+"critical thinking",
+"objective test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 335,
+"document": "MakioMarusik2019",
+"start": 0,
+"end": 638,
+"codes": [
+"evaluation instrument",
+"competency",
+"teaching quality",
+"validity",
+"reliability"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 336,
+"document": "Alfian2026",
+"start": 0,
+"end": 1373,
+"codes": [
+"cognitive test",
+"observation",
+"rubrics",
+"questionnaire",
+"implementation quality",
+"learning gain",
+"statistical significance",
+"student response",
+"structural analysis",
+"digital competency",
+"n-gain",
+"paired-samples t-test",
+"cohen's d",
+"descriptive statistics",
+"test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 337,
+"document": "Asogwa2021",
+"start": 0,
+"end": 1479,
+"codes": [
+"process",
+"rubric",
+"problem-solving aptitude",
+"difficulty perception",
+"problem definition",
+"calculation",
+"solution accuracy",
+"comparison",
+"assessment",
+"index"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 338,
+"document": "Gutfleisch2022",
+"start": 0,
+"end": 1381,
+"codes": [
+"questionnaire",
+"interview guide",
+"self-efficacy scale",
+"secure software development"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 339,
+"document": "BuentelloMontoya2024",
+"start": 0,
+"end": 936,
+"codes": [
+"watson-glaser",
+"critical thinking",
+"statistical significance",
+"normality",
+"kolmogorov-smirnov",
+"wilcoxon",
+"anova",
+"standardized test"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 340,
+"document": "Pan2026",
+"start": 0,
+"end": 1328,
+"codes": [
+"tcsa",
+"genai",
+"collaborative learning",
+"regulated use",
+"reflective use",
+"collaborative performance",
+"critical thinking",
+"problem-solving",
+"t-test",
+"performance comparison",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 341,
+"document": "R2022",
+"start": 0,
+"end": 1489,
+"codes": [
+"survey instrument",
+"psychomotor skill",
+"affective skill",
+"validity",
+"reliability",
+"factor analysis",
+"spss"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 342,
+"document": "Lam2026",
+"start": 0,
+"end": 1215,
+"codes": [
+"reliability",
+"validity",
+"structural equation modeling",
+"pilot test",
+"qualitative interview",
+"quantitative survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 343,
+"document": "Dukes2019",
+"start": 2829,
+"end": 3496,
+"codes": [
+"icca",
+"interprofessional education",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 344,
+"document": "Davishahl2019",
+"start": 0,
+"end": 1394,
+"codes": [
+"assessment instrument",
+"representational competence",
+"engineering mechanics",
+"vector",
+"community college",
+"regional university",
+"state university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 345,
+"document": "Davishahl2019",
+"start": 1395,
+"end": 2883,
+"codes": [
+"multiple-choice question",
+"representational competence",
+"statics",
+"validity evidence",
+"correlation",
+"exam wrapper",
+"vector representation",
+"item analysis",
+"difficulty score",
+"discrimination score",
+"whatcom community college",
+"western washington university",
+"utah state university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 346,
+"document": "Rathod2025",
+"start": 0,
+"end": 1368,
+"codes": [
+"ai-assessment engine",
+"automated e-learning system",
+"metacognitive layer",
+"model iteration",
+"debugging time",
+"rubric score",
+"inference speed",
+"memory usage",
+"classification accuracy",
+"image classification",
+"debugging efficiency",
+"creativity",
+"metacognitive skill",
+"empirical case study",
+"performance metrics",
+"rubric-based score"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 347,
+"document": "Carmona2026",
+"start": 0,
+"end": 1419,
+"codes": [
+"survey",
+"self-efficacy",
+"competence",
+"effect size",
+"statistical analysis",
+"confidence increase",
+"2d to 3d representation",
+"planar curve translation",
+"inferential analysis",
+"statistical significance"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 348,
+"document": "Carmona2026",
+"start": 1420,
+"end": 1506,
+"codes": [
+"self-report",
+"unpaired sample",
+"single-site context"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 349,
+"document": "Ford2020",
+"start": 0,
+"end": 1443,
+"codes": [
+"mslq",
+"survey",
+"motivation",
+"online",
+"paper"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 350,
+"document": "Acharya2017",
+"start": 0,
+"end": 1465,
+"codes": [
+"case study",
+"class exercise",
+"video case study",
+"requirements engineering",
+"software review",
+"configuration management",
+"software testing",
+"communication skill",
+"applied knowledge",
+"research exposure",
+"university",
+"dissemination"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 351,
+"document": "Sarker2024",
+"start": 0,
+"end": 1414,
+"codes": [
+"ccsce",
+"critical consciousness",
+"validity",
+"reliability",
+"exploratory factor analysis",
+"critical reflection",
+"critical action",
+"scale",
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 352,
+"document": "Sarker2024",
+"start": 1415,
+"end": 1750,
+"codes": [
+"ccsce scale",
+"civil engineering",
+"competency",
+"scale",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 353,
+"document": "Morano2020",
+"start": 0,
+"end": 1495,
+"codes": [
+"entrepreneurial attribute",
+"tolerance for ambiguity",
+"social awareness"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 354,
+"document": "Morano2020",
+"start": 1496,
+"end": 2611,
+"codes": [
+"eml survey",
+"entrepreneurial mindset",
+"psychometric property",
+"longitudinal growth",
+"curiosity",
+"connection",
+"creating value",
+"psychometric analysis",
+"longitudinal evaluation",
+"questionnaire",
+"performance assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 355,
+"document": "JIN2015",
+"start": 0,
+"end": 637,
+"codes": [
+"performance-based rubric",
+"engineering design skill",
+"effectiveness",
+"validation",
+"performance criteria",
+"contextual analysis",
+"evaluation rubric"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 356,
+"document": "Liu2026c",
+"start": 0,
+"end": 1297,
+"codes": [
+"gamified tool",
+"ai anxiety",
+"experimental design"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 357,
+"document": "Liu2026c",
+"start": 1298,
+"end": 2609,
+"codes": [
+"likert scale",
+"system usability scale",
+"ai anxiety",
+"ai cognitive bias",
+"ai self-efficacy",
+"measurement evidence",
+"ai anxiety reduction",
+"cognitive bias improvement",
+"user satisfaction",
+"cognitive bias",
+"self-efficacy",
+"pretest",
+"posttest",
+"baseline adjustment",
+"group interaction"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 358,
+"document": "Salunke2017",
+"start": 1339,
+"end": 2323,
+"codes": [
+"problem analysis",
+"experimental design",
+"coding",
+"individual work",
+"team work",
+"rubrics",
+"deviation analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 359,
+"document": "Smyser2020",
+"start": 0,
+"end": 1443,
+"codes": [
+"value rubric",
+"creative thinking",
+"engineering",
+"score",
+"course outcome",
+"comparison",
+"creativity",
+"problem-solving",
+"innovation",
+"analysis",
+"rubric",
+"evaluation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 360,
+"document": "Smyser2020",
+"start": 1444,
+"end": 2879,
+"codes": [
+"correlation analysis",
+"jury evaluation",
+"creative thinking"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 361,
+"document": "Pombo2025",
+"start": 0,
+"end": 1181,
+"codes": [
+"questionnaire",
+"trust",
+"familiarity",
+"confidence",
+"experiment",
+"comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 362,
+"document": "Elmunsvah2018",
+"start": 0,
+"end": 1223,
+"codes": [
+"technical literacy",
+"information literacy",
+"media literacy",
+"descriptive analysis",
+"universitas negeri malang"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 363,
+"document": "MohdSalleh2017",
+"start": 0,
+"end": 1350,
+"codes": [
+"likert scale",
+"survey",
+"student perception",
+"malaysia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 364,
+"document": "MohdSalleh2017",
+"start": 1351,
+"end": 1783,
+"codes": [
+"autonomy",
+"relatedness"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 365,
+"document": "Schar2017",
+"start": 0,
+"end": 1373,
+"codes": [
+"ise.5",
+"innovation self-efficacy",
+"engineering student",
+"validity",
+"reliability",
+"measurement property",
+"transversal competency",
+"innovation",
+"self-efficacy",
+"confirmatory factor analysis",
+"measurement analysis",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 366,
+"document": "Aristondo2019",
+"start": 0,
+"end": 1041,
+"codes": [
+"motivated strategies for learning questionnaire",
+"validation",
+"intrinsic motivation",
+"sub-scales result",
+"motivation comparison",
+"subgroup analysis",
+"questionnaire",
+"motivation",
+"latin america"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 367,
+"document": "Kinane2023",
+"start": 1343,
+"end": 2786,
+"codes": [
+"teamwork",
+"critical thinking",
+"communication"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 368,
+"document": "Jazebizadeh2020",
+"start": 0,
+"end": 1411,
+"codes": [
+"canada"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 369,
+"document": "Jazebizadeh2020",
+"start": 1412,
+"end": 2504,
+"codes": [
+"questionnaire",
+"validation",
+"technical skill",
+"reception",
+"completion",
+"evidence",
+"analytical skill",
+"problem-solving",
+"frequency modulation",
+"rehearsal",
+"assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 370,
+"document": "GarayRondero2024",
+"start": 0,
+"end": 1356,
+"codes": [
+"structured evaluation",
+"competency assessment",
+"problem-solving",
+"dimensional variation",
+"statistical analysis",
+"competency measurement",
+"multivariate data",
+"measurement variation",
+"evaluation method"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 371,
+"document": "Orazov2026",
+"start": 0,
+"end": 1013,
+"codes": [
+"cdio competency",
+"rubric",
+"effect size",
+"measurement evidence",
+"cdio standard",
+"technical competency",
+"quasi-experimental",
+"comparison",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 372,
+"document": "Haron2014",
+"start": 0,
+"end": 745,
+"codes": [
+"modified srl instrument",
+"mslq",
+"engineering student",
+"cfa",
+"measurement evidence",
+"self-regulation",
+"statics",
+"engineering",
+"measurement analysis",
+"srl instrument",
+"questionnaire",
+"malaysia",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 373,
+"document": "Barrage2017",
+"start": 0,
+"end": 1475,
+"codes": [
+"physical model",
+"teaching tool",
+"mechanics",
+"force",
+"mechanically stable structure",
+"moment",
+"critical thinking",
+"problem-solving",
+"model kits"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 374,
+"document": "Barrage2017",
+"start": 1476,
+"end": 2772,
+"codes": [
+"questionnaire",
+"core concept",
+"intuition",
+"validity",
+"inductive learning",
+"understanding",
+"assembly sequencing",
+"building construction",
+"comparison",
+"hands-on activity"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 375,
+"document": "Barrage2017",
+"start": 2773,
+"end": 3299,
+"codes": [
+"critical thinking",
+"application"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 376,
+"document": "Charite2016",
+"start": 0,
+"end": 867,
+"codes": [
+"soft skill",
+"non-verbal communication",
+"norway"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 377,
+"document": "Oishi2017",
+"start": 0,
+"end": 1288,
+"codes": [
+"scenario-based quizze",
+"concept inventory",
+"pre-test performance",
+"conceptual growth",
+"co-regulation",
+"transient property",
+"engineering analysis",
+"teamwork",
+"contrast gain",
+"pre-test evaluation",
+"quizze"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 378,
+"document": "Watson2016",
+"start": 0,
+"end": 1365,
+"codes": [
+"concept maps",
+"scoring method",
+"comparability",
+"interrater reliability",
+"validity",
+"statistical analysis",
+"measurement property",
+"variation",
+"scoring insight"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 379,
+"document": "Watson2016",
+"start": 1366,
+"end": 1733,
+"codes": [
+"holistic scoring",
+"traditional scoring",
+"categorical scoring"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 380,
+"document": "PAEZ2014",
+"start": 0,
+"end": 1362,
+"codes": [
+"competea questionnaire",
+"assessment",
+"engineering competency",
+"questionnaire",
+"competea",
+"measurement instrument",
+"spain",
+"geographical focus",
+"upmracing"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 381,
+"document": "PAEZ2014",
+"start": 1363,
+"end": 1865,
+"codes": [
+"organisational competency",
+"planning competency",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 382,
+"document": "Thurner2020",
+"start": 0,
+"end": 688,
+"codes": [
+"assessment tool",
+"self-reflection",
+"reliability",
+"data sets",
+"principal component analysis",
+"factor"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 383,
+"document": "Simper2016",
+"start": 0,
+"end": 1354,
+"codes": [
+"tlo tool",
+"engineering student",
+"competency",
+"reliability",
+"concurrent validity",
+"outcome motivation",
+"learning belief",
+"self-efficacy",
+"transfer",
+"organization",
+"testing",
+"consistency",
+"scale",
+"multiple-choice item",
+"open-ended response"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 384,
+"document": "Huvard2025",
+"start": 0,
+"end": 1428,
+"codes": [
+"survey",
+"validated scale",
+"engineering identity",
+"self-efficacy",
+"measurement evidence",
+"increased identity",
+"increased self-efficacy",
+"recognition",
+"competency",
+"pre/post survey",
+"analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 385,
+"document": "BastidaEscamilla2022",
+"start": 0,
+"end": 569,
+"codes": [
+"social justice",
+"civic commitment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 386,
+"document": "Fini2018",
+"start": 0,
+"end": 1224,
+"codes": [
+"survey instrument",
+"evaluation",
+"improvement",
+"learning outcome",
+"cognitive skill",
+"self-efficacy",
+"teamwork",
+"communication",
+"pre-post survey",
+"effectiveness",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 387,
+"document": "Beem2023",
+"start": 0,
+"end": 1447,
+"codes": [
+"self-efficacy",
+"self-determination",
+"agency",
+"anova",
+"t-test",
+"survey",
+"ghana",
+"ashesi university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 388,
+"document": "Beem2023",
+"start": 1448,
+"end": 2140,
+"codes": [
+"factor analysis",
+"africa"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 389,
+"document": "VanderWal2023",
+"start": 0,
+"end": 1479,
+"codes": [
+"test",
+"techno-mathematical literacy",
+"learning effect",
+"significant development",
+"mathematical knowledge",
+"workplace skill",
+"ict knowledge",
+"communicative skill",
+"difficulty comparison",
+"achievement level",
+"pretest",
+"posttest",
+"difficulty variation",
+"achievement variation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 390,
+"document": "Denson2018b",
+"start": 0,
+"end": 1431,
+"codes": [
+"instrument development",
+"self-efficacy",
+"three-dimensional modeling",
+"technical competency"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 391,
+"document": "Liu2022",
+"start": 0,
+"end": 1411,
+"codes": [
+"matlab/simulink",
+"computer lab",
+"curriculum enhancement",
+"design",
+"analysis",
+"vibration",
+"control system",
+"experimental lab",
+"mississippi state university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 392,
+"document": "Liu2022",
+"start": 1412,
+"end": 2141,
+"codes": [
+"questionnaire",
+"programming skill",
+"dynamic system",
+"effectiveness",
+"modeling",
+"simulation",
+"programming",
+"analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 393,
+"document": "Kittur2024",
+"start": 0,
+"end": 1262,
+"codes": [
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 394,
+"document": "Kittur2024",
+"start": 1263,
+"end": 2641,
+"codes": [
+"survey instrument",
+"likert scale",
+"open-ended question",
+"factor analysis",
+"reliability",
+"cronbach's alpha",
+"engineering self-efficacy",
+"design self-efficacy",
+"intentions to persist",
+"sense of belonging",
+"exploratory factor analysis",
+"factor structure",
+"survey",
+"demographic question"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 395,
+"document": "Kittur2024",
+"start": 2642,
+"end": 3117,
+"codes": [
+"t-test",
+"anova",
+"perception",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 396,
+"document": "Davis2023",
+"start": 0,
+"end": 1477,
+"codes": [
+"sjt",
+"global engineering competency",
+"self-report survey",
+"china",
+"study abroad"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 397,
+"document": "Davis2023",
+"start": 1478,
+"end": 1724,
+"codes": [
+"global engineering competency",
+"sjt",
+"china"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 398,
+"document": "VazquezParra2021",
+"start": 0,
+"end": 1426,
+"codes": [
+"questionnaire",
+"social entrepreneurship",
+"subcompetency",
+"perception level",
+"gender difference",
+"disciplinary analysis",
+"transversal competency",
+"hypothesis testing",
+"gender analysis",
+"disciplinary difference",
+"mexico"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 399,
+"document": "Baker2015",
+"start": 0,
+"end": 1359,
+"codes": [
+"instrument",
+"self-efficacy",
+"engineering",
+"mean score",
+"mathematical calculation",
+"statistical modeling",
+"technical knowledge",
+"communication skill",
+"logical thinking",
+"tool use",
+"self-efficacy analysis",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 400,
+"document": "Baker2015",
+"start": 1360,
+"end": 1593,
+"codes": [
+"persistence",
+"curiosity",
+"creativity",
+"practical skill",
+"understanding"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 401,
+"document": "Lazarus2018",
+"start": 0,
+"end": 1053,
+"codes": [
+"questionnaire",
+"self-responsibility",
+"factor analysis",
+"multidimensionality",
+"autonomy",
+"agency",
+"self-awareness",
+"self-management",
+"australia"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 402,
+"document": "Davies2015",
+"start": 0,
+"end": 1046,
+"codes": [
+"instrument",
+"cultural disposition",
+"validation",
+"model representation",
+"subcomponent",
+"cultural competence",
+"transversal competency",
+"validation process",
+"model analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 403,
+"document": "Abiodun2024",
+"start": 0,
+"end": 1393,
+"codes": [
+"curiosity assessment tool",
+"litman and spielberger",
+"quantitative analysis",
+"frequency",
+"percentage",
+"mean",
+"standard deviation",
+"curiosity",
+"pre-and post-investigative design",
+"statistical method",
+"t-test",
+"survey",
+"assessment tool"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 404,
+"document": "Abiodun2024",
+"start": 1394,
+"end": 2348,
+"codes": [
+"critical thinking"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 405,
+"document": "Butt2024",
+"start": 0,
+"end": 1452,
+"codes": [
+"cad self-efficacy",
+"instrument development",
+"3d modeling",
+"engineering design"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 406,
+"document": "Butt2024",
+"start": 1453,
+"end": 2879,
+"codes": [
+"cad self-efficacy scale",
+"3d modeling",
+"engineering design",
+"predictor",
+"video tutorial",
+"personal project",
+"cad software",
+"hierarchical regression",
+"analysis",
+"cad exposure",
+"survey",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 407,
+"document": "Zhang2023",
+"start": 0,
+"end": 1465,
+"codes": [
+"self-efficacy instrument",
+"biomedical engineering",
+"problem identification",
+"problem solving",
+"proposal writing",
+"content validity",
+"response processe",
+"expert review",
+"proposal writing skill",
+"think-aloud protocol",
+"validity analysis",
+"survey",
+"likert scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 408,
+"document": "Zhang2023",
+"start": 1466,
+"end": 2940,
+"codes": [
+"self-efficacy",
+"biomedical engineer",
+"clinical question",
+"grant proposal",
+"reliability",
+"validity",
+"cronbach's alpha",
+"correlation",
+"identify",
+"solve",
+"write",
+"factor analysis",
+"reliability statistics",
+"survey",
+"united state",
+"university",
+"internal consistency",
+"communality",
+"variation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 409,
+"document": "Cutri2023",
+"start": 0,
+"end": 1360,
+"codes": [
+"physics modeling",
+"soft-skill"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 410,
+"document": "Cutri2023",
+"start": 1361,
+"end": 2774,
+"codes": [
+"likert questionnaire",
+"rubrics",
+"student perception",
+"project evaluation",
+"physics modeling",
+"engineering application",
+"teamwork",
+"communication skill",
+"student feedback",
+"teacher evaluation",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 411,
+"document": "Rahdiyanta2019",
+"start": 0,
+"end": 1393,
+"codes": [
+"questionnaire",
+"test",
+"competence assessment",
+"content validity",
+"expert judgment",
+"hard-competence",
+"machining practice",
+"soft-competence",
+"readiness for work",
+"descriptive analysis",
+"regression",
+"path analysis",
+"yogyakarta",
+"bandung",
+"semarang"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 412,
+"document": "Smith2024",
+"start": 0,
+"end": 1399,
+"codes": [
+"self-reflection and insight scale",
+"engineering",
+"self-awareness",
+"engagement",
+"self-reflection",
+"insight",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 413,
+"document": "Smith2024",
+"start": 1400,
+"end": 2663,
+"codes": [
+"self-reflection",
+"insight",
+"scale development",
+"qualitative question",
+"scale",
+"university of florida",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 414,
+"document": "Yaghoubisharif2024",
+"start": 0,
+"end": 1449,
+"codes": [
+"scale",
+"resource",
+"self-assessment",
+"engagement",
+"transversal competency",
+"oregon state university",
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 415,
+"document": "Yaghoubisharif2024",
+"start": 1450,
+"end": 2792,
+"codes": [
+"scale development",
+"validated tool",
+"engagement",
+"validity",
+"factor analysis",
+"survey iteration",
+"measurement analysis",
+"scale",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 416,
+"document": "Chua2014",
+"start": 0,
+"end": 1130,
+"codes": [
+"knowledge",
+"problem-solving",
+"design skill",
+"qualitative analysis",
+"quantitative analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 417,
+"document": "Bombaerts2019",
+"start": 0,
+"end": 1480,
+"codes": [
+"questionnaire",
+"validation",
+"deep learning",
+"learning environment",
+"motivation",
+"empirical evidence",
+"t-test",
+"comparison",
+"analysis",
+"quantitative"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 418,
+"document": "MurbakNunes2025",
+"start": 0,
+"end": 999,
+"codes": [
+"likert-scale",
+"questionnaire",
+"teaching approach",
+"statistical validation",
+"motivation",
+"skills improvement",
+"programming skill",
+"teamwork",
+"evaluation",
+"statistical analysis"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 419,
+"document": "Bolhari2023",
+"start": 0,
+"end": 1489,
+"codes": [
+"likert-type survey",
+"innovation self-efficacy scale",
+"innovation interests scale",
+"career goals scale",
+"innovation self-efficacy",
+"career goal",
+"no significant difference",
+"innovation interest",
+"transversal competency",
+"pre-survey",
+"post-survey",
+"comparison",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 420,
+"document": "Zakariya2019",
+"start": 0,
+"end": 1412,
+"codes": [
+"inventory",
+"calculus self-efficacy",
+"psychometric property",
+"reliability",
+"correlation",
+"calculus",
+"self-efficacy",
+"factor analysis",
+"statistical method",
+"survey"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 421,
+"document": "Alhadiah2021",
+"start": 0,
+"end": 1498,
+"codes": [
+"semi-structured interview",
+"questionnaire",
+"needs analysis",
+"validity",
+"reliability",
+"triangulation",
+"task-based analysis",
+"methodology"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 422,
+"document": "Ippolito2022",
+"start": 1421,
+"end": 2317,
+"codes": [
+"self-efficacy survey",
+"computational assessment",
+"performance",
+"comprehension",
+"computational understanding",
+"rstudio self-efficacy",
+"theoretical self-efficacy",
+"statistical self-efficacy",
+"comparative analysis",
+"survey",
+"assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 423,
+"document": "Gwynn2024",
+"start": 0,
+"end": 1322,
+"codes": [
+"creativity",
+"innovation",
+"self-confidence",
+"achievement motivation",
+"leadership",
+"tolerance for failure"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 424,
+"document": "Gwynn2024",
+"start": 1323,
+"end": 2744,
+"codes": [
+"questionnaire",
+"entrepreneurial competency",
+"statistical correlation",
+"entrepreneurial intention",
+"self-efficacy",
+"career choice",
+"motivation",
+"statistical method",
+"analysis",
+"chile"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 425,
+"document": "Agarwal2023",
+"start": 1483,
+"end": 2933,
+"codes": [
+"m-guds-",
+"team effectiveness",
+"cultural competency",
+"scale",
+"midwestern",
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 426,
+"document": "Agarwal2023",
+"start": 2934,
+"end": 3466,
+"codes": [
+"reliability",
+"validity",
+"cultural competency"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 427,
+"document": "Phillips2019b",
+"start": 0,
+"end": 1410,
+"codes": [
+"em-psi",
+"problem solving",
+"critical thinking",
+"internal consistency",
+"reliability",
+"cronbach's alpha",
+"problem solving confidence",
+"approach-avoidance style",
+"personal control",
+"transversal competency",
+"anova",
+"statistical significance",
+"measurement analysis",
+"questionnaire",
+"survey",
+"washington state university",
+"geographical distribution"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 428,
+"document": "Phillips2019b",
+"start": 1411,
+"end": 1859,
+"codes": [
+"em-psi",
+"technical problem solving",
+"reliability",
+"consistency",
+"predictive validity",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 429,
+"document": "Scribner2022",
+"start": 0,
+"end": 1388,
+"codes": [
+"questionnaire",
+"validation",
+"engineering identity",
+"pre-post comparison",
+"positive gain",
+"confidence increase",
+"engineering skill",
+"observation",
+"transformative experience",
+"pre-post analysis",
+"survey response"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 430,
+"document": "Herrera2025",
+"start": 0,
+"end": 1445,
+"codes": [
+"modelo dxrs gitova",
+"research competency",
+"informational skill",
+"attitude",
+"normal distribution",
+"reliability",
+"normality test",
+"reliability evaluation",
+"hypothesis testing",
+"spss",
+"universidad de montemorelo"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 431,
+"document": "GonzalezAravena2025",
+"start": 0,
+"end": 1205,
+"codes": [
+"survey tool",
+"innovation competence",
+"reliability",
+"effectiveness",
+"psychometric test",
+"creativity",
+"critical thinking",
+"initiative",
+"teamwork",
+"networking",
+"factor analysis",
+"survey",
+"chile"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 432,
+"document": "Gupta2025",
+"start": 0,
+"end": 1426,
+"codes": [
+"rubrics",
+"computational competency",
+"statistical analyse",
+"validation",
+"factor structure",
+"java programming",
+"statistical method",
+"analysis",
+"assessment instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 433,
+"document": "Gupta2025",
+"start": 1427,
+"end": 2022,
+"codes": [
+"rubrics"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 434,
+"document": "Haase2014",
+"start": 0,
+"end": 1077,
+"codes": [
+"survey",
+"denmark"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 435,
+"document": "Pocsova2020",
+"start": 0,
+"end": 1413,
+"codes": [
+"scrum framework",
+"course validation",
+"competency measurement",
+"questionnaire analyse",
+"learning outcome",
+"effectiveness",
+"measurement analysis",
+"questionnaire",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 436,
+"document": "MotahhariNejad2021",
+"start": 0,
+"end": 1116,
+"codes": [
+"professional competencies scale",
+"validation",
+"engineering student",
+"reliability",
+"validity",
+"subscale",
+"knowledge",
+"reasoning",
+"technical engineering",
+"personal skill",
+"professional skill",
+"interpersonal skill",
+"confirmatory factor analysis",
+"measurement invariance",
+"gender",
+"scale",
+"measurement instrument"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 437,
+"document": "Taskinen2015",
+"start": 0,
+"end": 1087,
+"codes": [
+"competency model",
+"test item",
+"process dynamics",
+"reliability",
+"theory-based",
+"control",
+"reliability examination",
+"association"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 438,
+"document": "Ajmal2026",
+"start": 0,
+"end": 1291,
+"codes": [
+"plo questionnaire",
+"validation",
+"engineering student",
+"knowledge",
+"cognitive outcome",
+"professional skill",
+"ethical responsibility",
+"interpersonal skill",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 439,
+"document": "Ajmal2026",
+"start": 1292,
+"end": 1519,
+"codes": [
+"validated factor structure",
+"curriculum evaluation",
+"quality assurance"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 440,
+"document": "Ibrahim2018",
+"start": 0,
+"end": 1398,
+"codes": [
+"assessment instrument",
+"motivational attitude",
+"motivational behavior",
+"likert scale",
+"motivational assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 441,
+"document": "Ibrahim2018",
+"start": 1399,
+"end": 2856,
+"codes": [
+"peer evaluation",
+"attitudes instrument",
+"reliability index",
+"item discrimination index",
+"reliability calculation",
+"item discrimination calculation",
+"institutional diversity",
+"geographical range",
+"reliability variation",
+"item discrimination variation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 442,
+"document": "Lin2022",
+"start": 0,
+"end": 991,
+"codes": [
+"civic-minded graduate scale",
+"validation",
+"engineering",
+"mixed method",
+"validity evidence",
+"civic-mindedness",
+"validity evaluation",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 443,
+"document": "Shekhar2018",
+"start": 0,
+"end": 1447,
+"codes": [
+"ese scale",
+"validated instrument",
+"scale",
+"ese"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 444,
+"document": "Shekhar2018",
+"start": 1448,
+"end": 2857,
+"codes": [
+"descriptive statistics",
+"correlation",
+"regression analysis",
+"united state"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 445,
+"document": "Korkmaz2016",
+"start": 0,
+"end": 1494,
+"codes": [
+"measurement tool",
+"self-efficacy",
+"basic electronics skill",
+"validity",
+"reliability",
+"factor analysis",
+"item distinctiveness",
+"correlation",
+"measurement scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 446,
+"document": "Kumar2026",
+"start": 0,
+"end": 1307,
+"codes": [
+"coding scheme",
+"concept maps",
+"knowledge assessment",
+"inter-rater reliability",
+"kappa value",
+"measurement evidence",
+"validation",
+"reproducibility"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 447,
+"document": "Kumar2026",
+"start": 1308,
+"end": 1727,
+"codes": [
+"measurement tool",
+"project-based learning"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 448,
+"document": "Carnell2018",
+"start": 0,
+"end": 1336,
+"codes": [
+"pprs",
+"resilience",
+"construct",
+"adaptability",
+"optimism",
+"analysis",
+"performance",
+"survey",
+"scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 449,
+"document": "Carnell2018",
+"start": 1337,
+"end": 1903,
+"codes": [
+"psychometric property",
+"resilience",
+"performance measure",
+"psychometric analysis",
+"group comparison"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 450,
+"document": "Jardim2022",
+"start": 0,
+"end": 1500,
+"codes": [
+"soft skills inventory",
+"non-technical skill",
+"internal consistency",
+"invariance",
+"self-determination",
+"resilience",
+"empathy",
+"assertiveness",
+"social support",
+"teamwork",
+"two-stage approach",
+"item calibration",
+"model validation",
+"inventory",
+"soft skill",
+"portugal"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 451,
+"document": "Jardim2022",
+"start": 1501,
+"end": 1776,
+"codes": [
+"ssi",
+"transversal competency",
+"intra and interpersonal skill",
+"reliability",
+"validity",
+"measurement evidence",
+"intra skill",
+"interpersonal skill"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 452,
+"document": "Pineda2026",
+"start": 0,
+"end": 1310,
+"codes": [
+"cpse",
+"validation",
+"engineering student",
+"internal consistency",
+"variance",
+"reliable factor",
+"problem solving",
+"code management",
+"communication aptitude",
+"principal component analysis",
+"scale",
+"holy angel university"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 453,
+"document": "Kristianto2025",
+"start": 0,
+"end": 1408,
+"codes": [
+"digital literacy questionnaire",
+"employability scale",
+"efa",
+"cfa",
+"sem",
+"questionnaire"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 454,
+"document": "FlorianHuaman2026",
+"start": 0,
+"end": 1491,
+"codes": [
+"complex thinking scale",
+"peruvian engineering student",
+"fit indice",
+"internal consistency",
+"problem-solving",
+"critical analysis",
+"metacognition",
+"systems analysis",
+"creativity",
+"exploratory analysis",
+"confirmatory analysis",
+"scale",
+"peru"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 455,
+"document": "FlorianHuaman2026",
+"start": 1492,
+"end": 1785,
+"codes": [
+"cts-sr-23",
+"item refinement",
+"validation"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 456,
+"document": "Yoon2016",
+"start": 0,
+"end": 1133,
+"codes": [
+"leadership scale",
+"engineering student",
+"reliability",
+"factor analysis",
+"engineering practice",
+"leadership opportunity",
+"team motivation",
+"innovative change",
+"ethical action",
+"measurement analysis",
+"self-efficacy scale"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 457,
+"document": "Makhathini2020",
+"start": 0,
+"end": 933,
+"codes": [
+"erbq",
+"engineering",
+"belief",
+"reliability",
+"open-ended response",
+"independent thinking",
+"innovation",
+"questionnaire",
+"south africa",
+"low-income community"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 458,
+"document": "Sheridan2014",
+"start": 0,
+"end": 448,
+"codes": [
+"team-effectiveness inventory",
+"behavioural competency",
+"reliability",
+"confidence",
+"teamwork skill",
+"teaching assistant assessment"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 459,
+"document": "DeMara2019",
+"start": 0,
+"end": 999,
+"codes": [
+"assessment type",
+"online assessment",
+"cba",
+"problem-based learning",
+"socratic discussion"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 460,
+"document": "JaegerHelton2018",
+"start": 0,
+"end": 1401,
+"codes": [
+"scoring rubric",
+"validation",
+"abstract quality",
+"research skill",
+"writing skill"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 461,
+"document": "Parkavi2023",
+"start": 0,
+"end": 1229,
+"codes": [
+"self-report questionnaire",
+"emotional intelligence",
+"likert scale",
+"descriptive statistics",
+"cfa",
+"kmo",
+"bartlett's test",
+"self-awareness",
+"self-management",
+"motivation",
+"empathy",
+"social skill",
+"statistical analysis",
+"sample adequacy"
+],
+"source": "ATLAS.ti"
+},
+{
+"n": 10000,
+"document": "Berger2017",
+"start": 0,
+"end": 2045,
+"codes": [
+"rubric",
+"evaluation rubric",
+"grading",
+"soft skill",
+"project management",
+"engineering design",
+"capstone design",
+"abet",
+"educational objective",
+"united state",
+"university"
+],
+"source": "supplement"
+},
+{
+"n": 10001,
+"document": "DiazTriana2024",
+"start": 0,
+"end": 1291,
+"codes": [
+"data literacy",
+"rubric",
+"competency assessment",
+"quality assurance",
+"learning management system",
+"gamified tool",
+"curriculum",
+"teamwork",
+"effectiveness",
+"colombia",
+"university"
+],
+"source": "supplement"
+},
+{
+"n": 10002,
+"document": "Ortega2026",
+"start": 0,
+"end": 2212,
+"codes": [
+"sustainability competency",
+"digital competency",
+"assessment tool",
+"pre-post assessment",
+"empirical validation",
+"hypothesis validation",
+"lack of evidence",
+"augmented reality",
+"vr tool",
+"problem-based learning",
+"higher education"
+],
+"source": "supplement"
+},
+{
+"n": 10003,
+"document": "Robol2025",
+"start": 0,
+"end": 1113,
+"codes": [
+"survey",
+"motivation",
+"engagement",
+"student confidence",
+"programming",
+"simulation",
+"generative ai",
+"project-based learning",
+"preliminary result",
+"learning outcome"
+],
+"source": "supplement"
+},
+{
+"n": 10004,
+"document": "Verbic2017",
+"start": 0,
+"end": 1294,
+"codes": [
+"soft skill",
+"survey",
+"project-based learning",
+"case study",
+"engineering design",
+"effectiveness",
+"student satisfaction",
+"improvement",
+"course validation",
+"statistical analysis",
+"comparison"
+],
+"source": "supplement"
+},
+{
+"n": 10005,
+"document": "Zappe2014",
+"start": 0,
+"end": 1268,
+"codes": [
+"creativity",
+"creative self-efficacy",
+"global readiness",
+"identity",
+"value",
+"self-report",
+"group comparison",
+"hypothesis testing",
+"relationship"
+],
+"source": "supplement"
+}
+]

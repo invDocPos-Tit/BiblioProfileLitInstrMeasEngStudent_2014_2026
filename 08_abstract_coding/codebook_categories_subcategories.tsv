@@ -1,0 +1,57 @@
+nivel	id	nombre	definicion	codigos_abiertos	citas	documentos	pct_documentos
+categoria	A	Objeto de la medicion	Que se dice que se mide: la competencia, creencia o disposicion nombrada en el resumen.	636		313	90.2
+subcategoria	A1	Creencia en la propia capacidad	Autoeficacia, confianza y competencia percibida.	35	88	84	24.2
+subcategoria	A2	Pensamiento de orden superior	Pensamiento critico, resolucion de problemas, creatividad, pensamiento sistemico o computacional, metacognicion, toma de decisiones.	80	132	111	32.0
+subcategoria	A3	Competencias sociales y comunicativas	Comunicacion, trabajo en equipo, colaboracion, liderazgo, interculturalidad, empatia.	82	119	104	30.0
+subcategoria	A4	Autogestion y aprendizaje autonomo	Autorregulacion, autonomia, adaptabilidad, gestion del tiempo, reflexion, aprendizaje permanente.	58	79	70	20.2
+subcategoria	A5	Etica, sostenibilidad y compromiso social	Etica, responsabilidad social, sostenibilidad, civismo.	30	33	29	8.4
+subcategoria	A6	Competencias para el mercado	Empleabilidad, emprendimiento, innovacion, competencias profesionales y laborales.	47	60	51	14.7
+subcategoria	A7	Competencias tecnicas y disciplinares	Programacion, diseno, modelado, comprension conceptual, matematica, habilidades practicas de una especialidad.	164	147	131	37.8
+subcategoria	A8	Competencias digitales y de inteligencia artificial	Alfabetizacion digital, de datos y en IA generativa.	31	26	23	6.6
+subcategoria	A9	Disposiciones afectivas y motivacionales	Motivacion, implicacion, identidad, resiliencia, ansiedad, actitudes, intereses.	81	95	89	25.6
+subcategoria	A10	Competencia sin especificar	Rotulos genericos: competencia, habilidad, habilidades blandas o tecnicas, sin decir cual.	28	78	75	21.6
+categoria	B	Soporte de la medicion	Con que tipo de instrumento se capta el objeto.	333		327	94.2
+subcategoria	B1	Autoinforme	Cuestionario, encuesta, escala, Likert, inventario.	55	272	251	72.3
+subcategoria	B2	Prueba objetiva o de desempeno	Test, inventario conceptual, opcion multiple, tarea, juicio situacional, prueba estandarizada.	42	46	43	12.4
+subcategoria	B3	Rubrica y juicio de evaluadores	Rubricas, puntuacion por jueces, evaluacion entre pares, observacion.	47	71	65	18.7
+subcategoria	B4	Instrumento identificado por su nombre	Siglas o nombres propios de instrumentos, o instrumentos nombrados por su constructo.	116	115	100	28.8
+subcategoria	B5	Fuente cualitativa o abierta	Entrevistas, grupos focales, preguntas abiertas, reflexiones.	14	19	19	5.5
+subcategoria	B6	Calificaciones y registros	Notas, examenes del curso, entregables, registros de sistema, tiempos.	27	23	23	6.6
+subcategoria	B7	Instrumento sin especificar	Rotulos genericos: instrumento, herramienta de evaluacion.	32	115	105	30.3
+categoria	C	Construccion del instrumento	Que se hace para tener el instrumento: crearlo, adaptarlo, fundamentarlo, someterlo a expertos, pilotarlo o tomarlo ya validado.	100		112	32.3
+subcategoria	C1	Creacion del instrumento	Desarrollo de un instrumento nuevo y de sus items.	30	37	37	10.7
+subcategoria	C2	Adaptacion y traduccion	Modificar, abreviar, traducir o adaptar culturalmente un instrumento.	8	14	14	4.0
+subcategoria	C3	Fundamentacion en teoria o marco	Teorias, modelos y marcos con nombre que sostienen el instrumento.	23	22	21	6.1
+subcategoria	C4	Juicio de expertos y contenido	Validez de contenido y aparente, revision por expertos, indices de contenido.	15	22	22	6.3
+subcategoria	C5	Pilotaje y refinamiento	Estudios piloto, iteraciones, depuracion de items.	17	19	18	5.2
+subcategoria	C6	Instrumento tomado como ya validado	El instrumento se presenta como 'validado' de antemano.	7	20	20	5.8
+categoria	D	Evidencia de medicion	Que propiedades de medida se informan y con que nombre.	168		209	60.2
+subcategoria	D1	Consistencia interna	Alfa de Cronbach, omega, consistencia interna o un coeficiente o indice de fiabilidad.	9	34	34	9.8
+subcategoria	D2	Estabilidad y acuerdo	Test-retest, acuerdo entre evaluadores, kappa, correlacion intraclase.	20	14	14	4.0
+subcategoria	D3	Estructura interna	Analisis factorial exploratorio y confirmatorio, ajuste del modelo, dimensionalidad.	41	81	79	22.8
+subcategoria	D4	Validez y fiabilidad en general	Validez, validacion, fiabilidad o propiedades psicometricas nombradas sin precisar el tipo de evidencia.	39	185	171	49.3
+subcategoria	D5	Relacion con otras variables	Validez convergente, discriminante, de criterio, predictiva o concurrente.	8	10	10	2.9
+subcategoria	D6	Analisis de items	Dificultad, discriminacion, Rasch, teoria de respuesta al item.	16	10	10	2.9
+subcategoria	D7	Invarianza y equidad	Invarianza de medida, analisis multigrupo, equidad.	6	7	7	2.0
+subcategoria	D8	Procesos de respuesta	Pensamiento en voz alta, validez cognitiva.	4	3	3	0.9
+subcategoria	D9	Practicidad y usabilidad	Usabilidad, viabilidad, practicidad del instrumento.	17	13	12	3.5
+subcategoria	D10	Validacion en sentido laxo	El termino 'validar' se aplica a un curso, un modelo, una hipotesis o a la opinion de los estudiantes, no a una propiedad de medida.	8	11	11	3.2
+categoria	E	Uso analitico de las puntuaciones	Que se hace con los datos una vez obtenidos.	300		254	73.2
+subcategoria	E1	Comparacion de grupos e inferencia	Pruebas de diferencia, significacion, tamano del efecto.	62	98	96	27.7
+subcategoria	E2	Diseno de intervencion	Antes y despues, cuasiexperimento, grupo de control, ganancia.	55	60	58	16.7
+subcategoria	E3	Modelos explicativos	Regresion, ecuaciones estructurales, mediacion, correlacion entre constructos.	44	61	58	16.7
+subcategoria	E4	Descripcion de niveles	Estadistica descriptiva, medias, porcentajes, niveles.	32	49	49	14.1
+subcategoria	E5	Analisis cualitativo y mixto	Analisis tematico o de contenido, metodos mixtos, triangulacion.	31	43	42	12.1
+subcategoria	E6	Analitica computacional	Aprendizaje automatico, procesamiento de lenguaje, analitica de aprendizaje.	28	20	18	5.2
+subcategoria	E7	Analisis sin especificar	Rotulos genericos: analisis estadistico, analisis cuantitativo.	48	143	140	40.3
+categoria	F	Resultado declarado	Que se afirma al final: mejora, percepcion favorable, o variacion y limites.	101		115	33.1
+subcategoria	F1	Mejora atribuida a una intervencion	Eficacia, mejora, ganancia de aprendizaje, efecto positivo.	46	65	63	18.2
+subcategoria	F2	Percepcion y satisfaccion	Percepcion del estudiante, satisfaccion, retroalimentacion.	26	38	37	10.7
+subcategoria	F3	Variacion y limites	Variacion de las propiedades, resultados nulos, limitaciones reconocidas.	29	29	29	8.4
+categoria	G	Contexto de la medicion	Donde, con quien y en que marco pedagogico o normativo ocurre la medicion.	346		236	68.0
+subcategoria	G1	Pais o region	Lugar donde se hizo el estudio.	85	154	138	39.8
+subcategoria	G2	Institucion	Universidades y tipos de institucion.	52	54	53	15.3
+subcategoria	G3	Disciplina o asignatura	Rama de la ingenieria o curso en que se mide.	59	71	62	17.9
+subcategoria	G4	Poblacion	Quienes responden y sus caracteristicas.	11	34	34	9.8
+subcategoria	G5	Entorno pedagogico	Metodologia, recurso o tecnologia didactica que rodea la medicion.	112	86	79	22.8
+subcategoria	G6	Marco curricular y de acreditacion	Resultados de aprendizaje, estandares y organismos acreditadores.	27	31	28	8.1

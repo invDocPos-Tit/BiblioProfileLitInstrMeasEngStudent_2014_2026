@@ -1,0 +1,51 @@
+{
+ "semilla": 42,
+ "n_muestra": 70,
+ "n_corpus": 347,
+ "calibracion": [
+  "Smyser2020",
+  "AlonsoGalicia2025",
+  "Bento2026b",
+  "GalvanSanchez2017",
+  "Illanes2025",
+  "Bodnar2017"
+ ],
+ "estratos": {
+  "congreso 2014-2019": {
+   "corpus": 42,
+   "muestra": 9
+  },
+  "congreso 2020-2024": {
+   "corpus": 45,
+   "muestra": 9
+  },
+  "congreso 2025-2026": {
+   "corpus": 66,
+   "muestra": 13
+  },
+  "revista 2014-2019": {
+   "corpus": 40,
+   "muestra": 8
+  },
+  "revista 2020-2024": {
+   "corpus": 68,
+   "muestra": 14
+  },
+  "revista 2025-2026": {
+   "corpus": 86,
+   "muestra": 17
+  }
+ },
+ "prevalencia_segun_reglas_en_la_muestra_pct": {
+  "intervencion": 32.9,
+  "construccion": 24.3,
+  "modelo_explicativo": 18.6,
+  "evidencia_especifica": 32.9
+ },
+ "prevalencia_segun_reglas_en_el_corpus_pct": {
+  "intervencion": 39.8,
+  "construccion": 23.6,
+  "modelo_explicativo": 16.7,
+  "evidencia_especifica": 34.0
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "n": 347,
+ "replicas_bootstrap": 10000,
+ "semilla": 42,
+ "formato_proporciones": "[%, ic95 inf, ic95 sup, k, n]",
+ "definicion_evidencia": {
+  "especifica_estricta": 118,
+  "amplia_con_fiabilidad_sin_precisar": 118,
+  "solo_fiabilidad_sin_precisar": 0
+ },
+ "encuadres": {
+  "intervencion": [
+   39.8,
+   34.9,
+   45.0,
+   138,
+   347
+  ],
+  "modelo_explicativo": [
+   16.7,
+   13.0,
+   20.7,
+   58,
+   347
+  ],
+  "intervencion_y_modelo": [
+   2.9,
+   1.2,
+   4.9,
+   10,
+   347
+  ],
+  "ninguno_de_los_dos": [
+   46.4,
+   40.9,
+   51.6,
+   161,
+   347
+  ],
+  "evidencia_especifica": [
+   34.0,
+   29.1,
+   38.9,
+   118,
+   347
+  ],
+  "solo_validez_generica": [
+   26.8,
+   22.2,
+   31.7,
+   93,
+   347
+  ],
+  "sin_mencion": [
+   39.2,
+   34.0,
+   44.4,
+   136,
+   347
+  ]
+ },
+ "evidencia_segun_intervencion": {
+  "con_intervencion": [
+   18.1,
+   12.3,
+   24.6,
+   25,
+   138
+  ],
+  "sin_intervencion": [
+   44.5,
+   37.8,
+   51.2,
+   93,
+   209
+  ],
+  "generica_con_intervencion": [
+   29.7,
+   22.5,
+   37.7,
+   41,
+   138
+  ],
+  "generica_sin_intervencion": [
+   24.9,
+   19.1,
+   31.1,
+   52,
+   209
+  ],
+  "sin_mencion_con_intervencion": [
+   52.2,
+   43.5,
+   60.9,
+   72,
+   138
+  ],
+  "sin_mencion_sin_intervencion": [
+   30.6,
+   24.4,
+   37.3,
+   64,
+   209
+  ],
+  "diferencia_pp": [
+   26.4,
+   17.0,
+   35.6
+  ]
+ },
+ "evidencia_segun_intervencion_y_canal": {
+  "revista": {
+   "con_intervencion": [
+    23.0,
+    13.1,
+    34.4,
+    14,
+    61
+   ],
+   "sin_intervencion": [
+    51.1,
+    42.9,
+    59.4,
+    68,
+    133
+   ]
+  },
+  "congreso": {
+   "con_intervencion": [
+    14.3,
+    6.5,
+    22.1,
+    11,
+    77
+   ],
+   "sin_intervencion": [
+    32.9,
+    22.4,
+    43.4,
+    25,
+    76
+   ]
+  }
+ },
+ "por_canal": {
+  "revista": {
+   "intervencion": [
+    31.4,
+    24.7,
+    38.1,
+    61,
+    194
+   ],
+   "evidencia_especifica": [
+    42.3,
+    35.1,
+    49.5,
+    82,
+    194
+   ]
+  },
+  "congreso": {
+   "intervencion": [
+    50.3,
+    42.5,
+    58.2,
+    77,
+    153
+   ],
+   "evidencia_especifica": [
+    23.5,
+    17.0,
+    30.1,
+    36,
+    153
+   ]
+  }
+ },
+ "por_periodo": {
+  "2014-2019": {
+   "intervencion": [
+    24.4,
+    15.9,
+    34.1,
+    20,
+    82
+   ],
+   "evidencia_especifica": [
+    41.5,
+    30.5,
+    52.4,
+    34,
+    82
+   ],
+   "modelo_explicativo": [
+    14.6,
+    7.3,
+    22.0,
+    12,
+    82
+   ]
+  },
+  "2020-2024": {
+   "intervencion": [
+    33.6,
+    24.8,
+    42.5,
+    38,
+    113
+   ],
+   "evidencia_especifica": [
+    40.7,
+    31.9,
+    49.6,
+    46,
+    113
+   ],
+   "modelo_explicativo": [
+    20.4,
+    13.3,
+    28.3,
+    23,
+    113
+   ]
+  },
+  "2025-2026": {
+   "intervencion": [
+    52.6,
+    44.7,
+    60.5,
+    80,
+    152
+   ],
+   "evidencia_especifica": [
+    25.0,
+    18.4,
+    32.2,
+    38,
+    152
+   ],
+   "modelo_explicativo": [
+    15.1,
+    9.9,
+    21.1,
+    23,
+    152
+   ]
+  }
+ },
+ "por_anio": {
+  "2014": {
+   "n": 11,
+   "intervencion": 3,
+   "evidencia_especifica": 3
+  },
+  "2015": {
+   "n": 11,
+   "intervencion": 3,
+   "evidencia_especifica": 4
+  },
+  "2016": {
+   "n": 12,
+   "intervencion": 1,
+   "evidencia_especifica": 7
+  },
+  "2017": {
+   "n": 16,
+   "intervencion": 7,
+   "evidencia_especifica": 6
+  },
+  "2018": {
+   "n": 15,
+   "intervencion": 2,
+   "evidencia_especifica": 7
+  },
+  "2019": {
+   "n": 17,
+   "intervencion": 4,
+   "evidencia_especifica": 7
+  },
+  "2020": {
+   "n": 18,
+   "intervencion": 11,
+   "evidencia_especifica": 9
+  },
+  "2021": {
+   "n": 19,
+   "intervencion": 2,
+   "evidencia_especifica": 10
+  },
+  "2022": {
+   "n": 27,
+   "intervencion": 5,
+   "evidencia_especifica": 9
+  },
+  "2023": {
+   "n": 21,
+   "intervencion": 7,
+   "evidencia_especifica": 6
+  },
+  "2024": {
+   "n": 28,
+   "intervencion": 13,
+   "evidencia_especifica": 12
+  },
+  "2025": {
+   "n": 76,
+   "intervencion": 37,
+   "evidencia_especifica": 19
+  },
+  "2026": {
+   "n": 76,
+   "intervencion": 43,
+   "evidencia_especifica": 19
+  }
+ },
+ "concordancia_con_diccionarios": {
+  "evidencia_especifica_vs_terminos_especificos": {
+   "acuerdo_pct": 73.5,
+   "kappa": 0.489,
+   "ambos": 110,
+   "solo_codificacion": 8,
+   "solo_diccionario": 84,
+   "ninguno": 145
+  },
+  "autoinforme_B1_vs_terminos_de_autoinforme": {
+   "acuerdo_pct": 89.3,
+   "kappa": 0.702,
+   "ambos": 249,
+   "solo_codificacion": 2,
+   "solo_diccionario": 35,
+   "ninguno": 61
+  },
+  "desempeno_B2_B3_vs_terminos_de_desempeno": {
+   "acuerdo_pct": 89.9,
+   "kappa": 0.72,
+   "ambos": 63,
+   "solo_codificacion": 32,
+   "solo_diccionario": 3,
+   "ninguno": 249
+  }
+ },
+ "M6_evidencia_codificada": {
+  "n": 347,
+  "eventos": 118,
+  "or": {
+   "intervencion": [
+    0.34,
+    0.2,
+    0.58
+   ],
+   "modelo_explicativo": [
+    0.94,
+    0.5,
+    1.75
+   ],
+   "revista": [
+    2.28,
+    1.37,
+    3.78
+   ],
+   "anio": [
+    0.93,
+    0.87,
+    1.0
+   ],
+   "log_palabras": [
+    2.06,
+    1.01,
+    4.21
+   ]
+  }
+ },
+ "M6_sin_encuadres": {
+  "n": 347,
+  "eventos": 118,
+  "or": {
+   "revista": [
+    2.71,
+    1.66,
+    4.42
+   ],
+   "anio": [
+    0.91,
+    0.85,
+    0.97
+   ],
+   "log_palabras": [
+    2.13,
+    1.06,
+    4.25
+   ]
+  }
+ },
+ "M4b_reproducido": {
+  "n": 347,
+  "eventos": 194,
+  "or": {
+   "revista": [
+    3.36,
+    2.12,
+    5.33
+   ],
+   "anio": [
+    0.89,
+    0.83,
+    0.95
+   ],
+   "tecnica": [
+    0.84,
+    0.52,
+    1.35
+   ],
+   "transversal": [
+    0.97,
+    0.58,
+    1.6
+   ],
+   "log_palabras": [
+    1.58,
+    0.8,
+    3.11
+   ]
+  }
+ },
+ "M4c_terminos_especificos_con_intervencion": {
+  "n": 347,
+  "eventos": 194,
+  "or": {
+   "revista": [
+    2.89,
+    1.79,
+    4.66
+   ],
+   "anio": [
+    0.91,
+    0.85,
+    0.98
+   ],
+   "tecnica": [
+    0.94,
+    0.57,
+    1.54
+   ],
+   "transversal": [
+    0.88,
+    0.52,
+    1.49
+   ],
+   "log_palabras": [
+    1.53,
+    0.76,
+    3.06
+   ],
+   "intervencion": [
+    0.35,
+    0.22,
+    0.56
+   ]
+  }
+ },
+ "evidencia_por_anio_y_canal": {
+  "n": 347,
+  "eventos": 118,
+  "or": {
+   "revista": [
+    2.71,
+    1.66,
+    4.42
+   ],
+   "anio": [
+    0.91,
+    0.85,
+    0.97
+   ],
+   "log_palabras": [
+    2.13,
+    1.06,
+    4.25
+   ]
+  }
+ },
+ "intervencion_por_anio_y_canal": {
+  "n": 347,
+  "eventos": 138,
+  "or": {
+   "revista": [
+    0.4,
+    0.26,
+    0.64
+   ],
+   "anio": [
+    1.16,
+    1.09,
+    1.24
+   ],
+   "log_palabras": [
+    0.81,
+    0.42,
+    1.55
+   ]
+  }
+ }
+}

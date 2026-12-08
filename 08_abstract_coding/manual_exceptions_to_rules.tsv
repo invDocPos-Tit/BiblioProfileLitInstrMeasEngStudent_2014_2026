@@ -1,0 +1,158 @@
+# codigo	subcategoria	(excepciones a las reglas de tf_axial.py, decididas al revisar cada subcategoria)
+ai validation	D10
+course validation	D10
+hypothesis validation	D10
+student validation	D10
+experimental validation	D10
+model validation	D10
+model validity	D10
+credibility	D10
+spanish validation	C2
+calculation accuracy	A7
+graphical accuracy	A7
+solution accuracy	A7
+technical accuracy	A7
+content accuracy	A8
+classification accuracy	E6
+predictive accuracy	E6
+mean accuracy	E6
+self-leadership	A4
+professional ethics	A5
+professional identity	A9
+hazard recognition	A7
+contextual competence	A5
+cybersecurity competency	A7
+cybersecurity skill	A7
+basic electronics skill	A7
+outcome analysis	E7
+outcome assessment	E7
+performance analysis	E7
+competency analysis	E7
+code management	A7
+configuration management	A7
+information management	A7
+technological mastery	A7
+scaled structure	G5
+large-scale instrument	B2
+bpns-g scale	B4
+ise scale	B4
+grit scale	B4
+planar curve translation	A7
+scrum framework	G5
+assessment framework	B7
+theoretical self-efficacy	A1
+statistical self-efficacy	A1
+statistical reasoning	A7
+statistical modeling	A7
+statistical task	A7
+methodological competency	A7
+methodological training	A7
+statistical improvement	F1
+intercultural effectiveness	A3
+intercultural effectiveness scale	B4
+team effectiveness	A3
+team-effectiveness inventory	B4
+effective skill	A10
+self-perception	A1
+generic skills perception questionnaire	B4
+feedback instrument	B7
+adaptive feedback	G5
+feedback session	G5
+university social entrepreneurship questionnaire	B4
+physics modeling	A7
+physics reasoning	A7
+knowledge construction	A7
+student outcome	A10
+student confidence	A1
+student engagement	A9
+student interaction	A3
+entrepreneurial characteristics	A6
+leadership characteristics	A3
+biomedical engineer	G3
+software engineer	G3
+hands-on skill	A7
+remote laboratory skill	A7
+ese-abet	B4
+plo questionnaire	B4
+extracurricular engagement	A9
+non-technical skill	A10
+non-technical competency	A10
+global engineering competency	A3
+academic performance	B6
+automation studio	G5
+cad software	G5
+lsp activity	G5
+uta training	G5
+agreement scale	B1
+mathematica	G5
+standardized test	B2
+standardized tool	B7
+concept maps	B2
+control	A4
+testing	E7
+analytic procedure	D2
+holistic procedure	D2
+approach-avoidance style	A2
+architecture analysis	A7
+ceas	B4
+choice of major	A9
+clarity	D9
+condition assessment	A7
+constructed response task	B2
+contextual analysis	E5
+deviation analysis	E1
+differential system	A7
+distinct domain	D3
+engineering program	G3
+error analysis	E7
+evaluation alignment	G6
+explorative analysis	D3
+implementation quality	G5
+individual work	G5
+learning demand	F2
+learning experience	G5
+measures of typical performance	B1
+meb performance	B6
+mechanically stable structure	A7
+model analysis	E7
+model assumption	E7
+online assessment	B2
+polarisation ratio	E4
+predictive analysis	E3
+preliminary result	F3
+procedural consistency	A7
+procedural guideline	G5
+project evaluation	B3
+project learning	G5
+project quality	B6
+proposed solution	A2
+question type	C1
+r-square	E3
+real-time implementation	A7
+repeated measure	E2
+research-oriented	A7
+retention factor	A9
+scrum	G5
+selective structure	D3
+semester analysis	E2
+situational factor	A9
+structural	D3
+structural analysis	A7
+structural assessment	A7
+task-based analysis	E7
+technology processe	A7
+upmracing	G5
+challenging	F2
+change	A4
+conception	A7
+content	C1
+excellent	E4
+marshaling	A7
+resource	G5
+surrounding	G5
+system	A7
+literature review	C1
+technical literature	C1
+work skill	A6
+workplace skill	A6
+global readiness	A3
