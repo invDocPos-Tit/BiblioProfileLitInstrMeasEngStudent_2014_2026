@@ -1,7 +1,7 @@
 # Data and code for: Bibliometric profile of the literature on instruments for measuring engineering students' competencies, 2014–2026
 
 Segundo Francisco Segura Altamirano (sseguraal@ucvvirtual.edu.pe) and Bertila Hernández Fernández (hfernandezb@ucvvirtual.edu.pe), Universidad César Vallejo, Chiclayo, Peru.
-Deposited in Zenodo. DOI: https://doi.org/10.5281/zenodo.24453287. Source repository: https://github.com/invDocPos-Tit/BiblioLitInstr_EngineeringStudents. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), for all the files in this repository.
+Deposited in Zenodo. DOI (all versions of this deposit; resolves to the latest): https://doi.org/10.5281/zenodo.24988680. The earlier deposit of November 2026, without the coding of the abstracts, remains at https://doi.org/10.5281/zenodo.24453287 and is referred to below as version 1. Source repository: https://github.com/invDocPos-Tit/BiblioProfileLitInstrMeasEngStudent_2014_2026. Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), for all the files in this repository.
 
 **Version 2 (December 2026)** adds the qualitative coding of the abstracts (`08_abstract_coding/`), the supplementary material of the article (`09_supplementary_material/`) and greyscale versions of the figures (`07_figures_and_tables/greyscale/`). The files of version 1 are unchanged, except for one heading in `07_figures_and_tables/figure_captions.md` and one comment line in `06_derived_data/calculos_entrega_en.py`, reworded; no data or computation changed.
 
